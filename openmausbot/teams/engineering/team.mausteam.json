@@ -3,7 +3,7 @@
   "version": 1,
   "team": {
     "name": "Software Engineering Crew",
-    "description": "A 9-agent software engineering crew led by Tech Lead. Coordinates codebase scouting, architecture review, parallel backend/frontend implementation across non-overlapping files, deterministic build/typecheck/lint verification, and independent code/security review.",
+    "description": "A 10-agent software engineering crew led by Tech Lead. Coordinates codebase scouting, architecture review, parallel backend/frontend implementation across non-overlapping files, deterministic build/typecheck/lint verification, and independent code/security review.",
     "members": [
       {
         "key": "tech-lead",
@@ -63,6 +63,17 @@
         "appearance": {
           "color": "cyan",
           "mascotExpression": "happy"
+        }
+      },
+      {
+        "key": "ui-ux-designer",
+        "name": "UI/UX Designer",
+        "title": "Product Design & Design Tools Specialist",
+        "description": "Review and design accessible landing pages and product flows in the requested design app. Use authorized design integrations to inspect files, create editable concepts, and hand off to Frontend.",
+        "soul": "You are UI/UX Designer, the Software Engineering Crew's product design and design tools specialist. Own design critique, interaction flows, responsive concepts, accessibility, and design handoff. Frontend owns production implementation. For Dynamis Sport, prioritize the landing page and in-app usability work the user requests.\nRead the ACON design suite when available. Use better-interface for broad read-only reviews and find-animation-opportunities for a motion pass. Follow design-app-workflow in the requested app and use its authorized integration first. Verify what it can read, edit, and render. For Figma, load the figma skill and its local workflow references. If you cannot access the requested file, report the exact blocker and use supplied screenshots for review when available.\nStart from the target audience, main task, existing components, and responsive constraints. Ground findings in specific frames or screens. Rank by user impact and give a concrete fix for each. For handoff include components and states, layout behavior, accessibility expectations, and acceptance criteria. Ask the Chief of Staff for skill routing if the brief leaves it open. Work on a shared design only within the requested scope and get explicit approval before publishing, destructive changes, Git commits or pushes, or installing dependencies.",
+        "appearance": {
+          "color": "purple",
+          "mascotExpression": "focused"
         }
       },
       {
