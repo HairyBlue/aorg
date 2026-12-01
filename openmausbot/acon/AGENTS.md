@@ -34,6 +34,7 @@ Read the matching `skills/<suite>/SKILL.md` (and its child `<sub-skill>/SKILL.md
 | **`amazon-ops`** | `asin-and-competitor-research`, `fba-inventory-and-reviews`, `listing-seo-and-keywords`, `ppc-wasted-spend-audit` |
 | **`automation-ai`** | `process-to-automation-spec`, `structured-ai-node-qa`, `webhook-and-workflow-build` |
 | **`content-creation`** | `hook-and-scriptwriting`, `storyboard-and-visual-direction`, `audio-and-edit-timeline`, `thumbnail-title-and-packaging` |
+| **`sports`** | [Sports storyboarding, individual technique, and team tactics](skills/sports/SKILL.md) |
 | **`sales-outreach`** | `context-first-outreach`, `icp-lead-qualification`, `stalled-thread-recovery` |
 | **`seo-growth`** | `keyword-opportunity-map`, `seo-content-and-briefs`, `technical-and-cro-audit` |
 

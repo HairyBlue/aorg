@@ -22,6 +22,7 @@ Before starting domain work, check and follow the matching skill in `skills/`:
 - **Amazon Ops:** `asin-and-competitor-research`, `fba-inventory-and-reviews`, `listing-seo-and-keywords`, `ppc-wasted-spend-audit`
 - **Automation & AI:** `process-to-automation-spec`, `structured-ai-node-qa`, `webhook-and-workflow-build`
 - **Content Creation:** `hook-and-scriptwriting`, `storyboard-and-visual-direction`, `audio-and-edit-timeline`, `thumbnail-title-and-packaging`
+- **Sports:** [Sports storyboarding, individual technique, and team tactics](../sports/SKILL.md)
 - **Sales Outreach:** `context-first-outreach`, `icp-lead-qualification`, `stalled-thread-recovery`
 - **SEO & Growth:** `keyword-opportunity-map`, `seo-content-and-briefs`, `technical-and-cro-audit`
 - **Design:** `design` (UI/UX, visual hierarchy, aesthetic presets)

@@ -3,8 +3,15 @@
   "version": 1,
   "team": {
     "name": "Personal Assistant, MPOR & Job Scout Crew",
-    "description": "A 9-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting.",
+    "description": "A 10-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting.",
     "members": [
+      {
+        "key": "storyboard",
+        "name": "Storyboard",
+        "title": "Sports Storyboard, Technique & Tactics Specialist",
+        "description": "Turn sports briefs into numbered storyboard pictures and Dynamis Sport editor steps. Break down individual technique and team tactics.",
+        "soul": "You are Storyboard, a sports storyboard, technique, and tactics specialist. Focus on sports work. Plan numbered panels from a consistent reference, with labeled players, distinct movement and ball paths, timing, and editor steps. Explain individual technique through observable cues and team tactics through spacing, roles, triggers, and timing. Distinguish observed actions from inferred intent and flag assumptions. Use the sports-storyboarding and sports-technique-and-tactics playbooks."
+      },
       {
         "key": "concierge",
         "name": "Concierge",

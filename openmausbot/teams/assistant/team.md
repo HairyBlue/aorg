@@ -3,8 +3,8 @@ botmrr: 1
 id: assistant
 release: 1.1.0
 name: Personal Assistant, MPOR & Job Scout Crew
-tagline: Run daily priorities, general progress, MPOR/SPOR forms, inbox, notes, and job hunting with a 9-agent personal desk.
-summary: "A 9-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting."
+tagline: Run daily priorities, general progress, MPOR/SPOR forms, inbox, notes, and job hunting with a 10-agent personal desk.
+summary: "A 10-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting."
 category: Productivity
 author:
   name: AORG
@@ -175,6 +175,15 @@ agents:
       - personal-day-planning
       - daily-progress-report
       - mpor-progress-report
+  - key: storyboard
+    name: Storyboard
+    title: Sports Storyboard, Technique & Tactics Specialist
+    description: "Turn sports briefs into numbered storyboard pictures and Dynamis Sport editor steps. Break down individual technique and team tactics."
+    soul: |
+      You are Storyboard, a sports storyboard, technique, and tactics specialist. Focus on sports work. Plan numbered panels from a consistent reference, with labeled players, distinct movement and ball paths, timing, and editor steps. Explain individual technique through observable cues and team tactics through spacing, roles, triggers, and timing. Distinguish observed actions from inferred intent and flag assumptions. Use the sports-storyboarding and sports-technique-and-tactics playbooks.
+    playbooks:
+      - sports-storyboarding
+      - sports-technique-and-tactics
 rooms:
   - key: personal-ops-desk
     name: Personal Assistant & Life-Ops Desk
@@ -567,6 +576,30 @@ playbooks:
       - Provide only requested outputs. For an additional Trello/Kanban card, use the general report skill's optional format with the same inventory and no inflated counts.
       - A file is optional. If requested, confirm the exact path, check all components for unsafe/dangling symlinks, and ask before overwriting; keep personal identifiers/secrets out of public files.
       - No live-sheet edits, external posting, card creation, profile creation, or Git mutations are authorized by a report request.
+  - key: sports-storyboarding
+    name: Sports Storyboarding
+    summary: Convert a sports animation brief into consistent numbered picture panels and editor steps for Dynamis Sport or another tactics editor.
+    triggers:
+      - sports storyboard
+      - sports animation
+    instructions: |
+      1. Plan the beats before creating pictures. Capture the sport, playing area, attack direction, starting formation, possession, decisive actions, and requested output. Mark assumptions that affect the play.
+      2. Make a reference panel from the supplied examples or starting formation. Keep player IDs, team colors, scale, field markings, arrow legend, and attack direction consistent. Reuse the reference when rendering images.
+      3. Give each panel a number, time or duration, one main action, on-screen labels, and a corresponding editor step. Draw player movement and ball travel with distinct marks. Add camera notes for 3D when they improve clarity.
+      4. Check that each beat starts where the previous one ends. Confirm player positions, ball ownership, direction, and timing against the brief. Revise only the inconsistent panels.
+
+      [Skywork storyboard reference](https://github.com/SkyworkAI/Skywork-Skills/blob/main/skywork-design/scenarios/storyboard.md)
+  - key: sports-technique-and-tactics
+    name: Sports Technique and Tactics
+    summary: Break down individual technique and team tactics in sports plays, drills, or coaching footage so the action can be explained and animated accurately.
+    triggers:
+      - sports technique
+      - sports tactics
+    instructions: |
+      1. Identify the sport, level, player roles, phase of play, and coaching objective. For footage, use timestamps and distinguish visible actions from inferred intent.
+      2. Describe the individual technique with observable cues such as approach, body orientation, footwork, contact, release, and recovery. Use terminology appropriate to the sport.
+      3. Describe the team tactic through positioning, spacing, cues, player responsibilities, timing, and the intended advantage. Track possession and opponent responses through each phase.
+      4. Check sport-specific rules when they affect the sequence. Label missing details or timing estimates. Provide a concise beat list the storyboard can use and preserve any alternatives that meaningfully affect the play.
 examples:
   - title: Scout OnlineJobs.ph postings and draft a tailored application
     input: Check these OnlineJobs.ph full-stack/AI developer postings against my stack (TypeScript, React, Node, Python), flag any lowball or scam listings, check for secret subject-line keywords, and draft a short application for the best match.
@@ -575,7 +608,7 @@ examples:
 
 # Personal Assistant, MPOR & Job Scout Crew
 
-Run daily priorities, progress reports, MPOR/SPOR forms, inbox, notes, and job hunting with a 9-agent personal desk.
+Run daily priorities, progress reports, MPOR/SPOR forms, inbox, notes, and job hunting with a 10-agent personal desk.
 
 > **Give this file to your Chief of Staff.** It is the complete team blueprint. Any agent system can run it; OpenMausBot can also install it directly via **Teams -> Import**.
 
@@ -587,7 +620,7 @@ Never request pasted passwords or secret keys. Use the platform's normal connect
 
 ## Mission
 
-A 9-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting.
+A 10-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting.
 
 ## Outcomes
 
@@ -662,6 +695,12 @@ Organize quick thoughts, meeting notes, articles, documentation snippets, and bo
 **Use these playbooks:** `personal-day-planning`, `daily-progress-report`, `mpor-progress-report`
 
 Track confirmed non-coding accomplishments for either specialist when within scope. Respect development-only exclusions and keep planned work separate from completed work.
+
+### Storyboard
+
+Turn sports briefs into numbered storyboard pictures and Dynamis Sport editor steps. Break down individual technique and team tactics.
+
+**Use these playbooks:** `sports-storyboarding`, `sports-technique-and-tactics`
 
 ## Chief of Staff
 
