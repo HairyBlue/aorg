@@ -1,6 +1,6 @@
 # Software Engineering Crew (`engineering`)
 
-An importable 10-agent software engineering team for **OpenMausBot**, led by **Tech Lead (`tech-lead`)**.
+An importable 11-agent software engineering team for **OpenMausBot**, led by **Tech Lead (`tech-lead`)**.
 
 *(Note: General progress reports use `daily-progress-reporter`. Prescribed MPOR/SPOR forms use `mpor-reporter` in [the Assistant team](../assistant/README.md).)*
 
@@ -15,6 +15,7 @@ An importable 10-agent software engineering team for **OpenMausBot**, led by **T
 | Role | Bundled skills and use |
 | --- | --- |
 | UI/UX Designer | `design-app-workflow` for shared design and handoff, `better-interface` for broad audits, `find-animation-opportunities` for motion reviews, and `figma-use` when a task needs a native Figma artifact |
+| Figbot | `figma-use` with the configured `figma` MCP integration (`https://mcp.figma.com/mcp`) on any supporting engine (e.g., Codex today, or AGY/others once supported) for live Figma inspection, canvas edits, and asset/handoff exports |
 | Frontend | `design-app-workflow` for responsive behavior, component handoff, and verification of UI states against actual responses |
 | Backend | `design-app-workflow` for the validation, permissions, and response contract |
 
