@@ -1,0 +1,222 @@
+{
+  "format": "openbot.org",
+  "version": 1,
+  "source": "HairyBlue/aorg (openmausbot)",
+  "teams": [
+    {
+      "id": "amazon-ops",
+      "name": "Amazon FBA & Seller Central Operations Crew",
+      "manifest": "teams/amazon-ops/team.openbot.json",
+      "section": "Amazon FBA & Seller Central Operations Crew",
+      "channel": "Amazon Seller Central Desk",
+      "leadAgent": "seller-lead",
+      "agentCount": 5,
+      "skillCount": 4,
+      "agents": [
+        "seller-lead",
+        "product-scout",
+        "listing-seo",
+        "ppc-analyst",
+        "inventory-ops"
+      ],
+      "skills": [
+        "asin-and-competitor-research",
+        "fba-inventory-and-reviews",
+        "listing-seo-and-keywords",
+        "ppc-wasted-spend-audit"
+      ]
+    },
+    {
+      "id": "assistant",
+      "name": "Personal Assistant, MPOR & Job Scout Crew",
+      "manifest": "teams/assistant/team.openbot.json",
+      "section": "Personal Assistant, MPOR & Job Scout Crew",
+      "channel": "Personal Assistant & Life-Ops Desk",
+      "leadAgent": "concierge",
+      "agentCount": 10,
+      "skillCount": 7,
+      "agents": [
+        "storyboard",
+        "concierge",
+        "job-scout",
+        "job-scout-2",
+        "job-scout-3",
+        "mpor-reporter",
+        "daily-progress-reporter",
+        "inbox-triage",
+        "second-brain",
+        "admin-ops"
+      ],
+      "skills": [
+        "daily-progress-report",
+        "inbox-and-notes-triage",
+        "job-hunt-onlinejobs",
+        "mpor-progress-report",
+        "personal-day-planning",
+        "sports-storyboarding",
+        "sports-technique-and-tactics"
+      ]
+    },
+    {
+      "id": "automation-ai",
+      "name": "Workflow Automation & AI Systems Crew",
+      "manifest": "teams/automation-ai/team.openbot.json",
+      "section": "Workflow Automation & AI Systems Crew",
+      "channel": "Automation & AI Lab",
+      "leadAgent": "automation-architect",
+      "agentCount": 4,
+      "skillCount": 3,
+      "agents": [
+        "automation-architect",
+        "process-mapper",
+        "workflow-builder",
+        "prompt-qa"
+      ],
+      "skills": [
+        "process-to-automation-spec",
+        "structured-ai-node-qa",
+        "webhook-and-workflow-build"
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business, Client & Agency Operations Crew",
+      "manifest": "teams/business/team.openbot.json",
+      "section": "Business, Client & Agency Operations Crew",
+      "channel": "Business & Client Ops Room",
+      "leadAgent": "ops-director",
+      "agentCount": 4,
+      "skillCount": 3,
+      "agents": [
+        "ops-director",
+        "sop-architect",
+        "client-success",
+        "market-intel"
+      ],
+      "skills": [
+        "client-delivery-and-scope",
+        "competitor-and-spend-audit",
+        "sop-and-process-builder"
+      ]
+    },
+    {
+      "id": "content-creation",
+      "name": "Content Creation, Video & Production Crew",
+      "manifest": "teams/content-creation/team.openbot.json",
+      "section": "Content Creation, Video & Production Crew",
+      "channel": "Content Creation Studio",
+      "leadAgent": "showrunner",
+      "agentCount": 5,
+      "skillCount": 4,
+      "agents": [
+        "showrunner",
+        "script-writer",
+        "visual-director",
+        "edit-producer",
+        "growth-packager"
+      ],
+      "skills": [
+        "audio-and-edit-timeline",
+        "hook-and-scriptwriting",
+        "storyboard-and-visual-direction",
+        "thumbnail-title-and-packaging"
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Software Engineering Crew",
+      "manifest": "teams/engineering/team.openbot.json",
+      "section": "Software Engineering Crew",
+      "channel": "Engineering Room",
+      "leadAgent": "tech-lead",
+      "agentCount": 11,
+      "skillCount": 9,
+      "agents": [
+        "tech-lead",
+        "scout",
+        "researcher",
+        "architect",
+        "backend",
+        "frontend",
+        "ui-ux-designer",
+        "figbot",
+        "fullstack",
+        "qa-reviewer",
+        "devops-guard"
+      ],
+      "skills": [
+        "better-interface",
+        "code-and-security-review",
+        "design-app-workflow",
+        "figma-use",
+        "find-animation-opportunities",
+        "parallel-crew-dispatch",
+        "pragmatic-engineering",
+        "team-orchestration",
+        "ui-craft-delivery"
+      ]
+    },
+    {
+      "id": "sales-outreach",
+      "name": "Sales, Lead Qualification & Outreach Crew",
+      "manifest": "teams/sales-outreach/team.openbot.json",
+      "section": "Sales, Lead Qualification & Outreach Crew",
+      "channel": "Sales & Outreach Desk",
+      "leadAgent": "revenue-lead",
+      "agentCount": 3,
+      "skillCount": 3,
+      "agents": [
+        "revenue-lead",
+        "lead-miner",
+        "outreach-closer"
+      ],
+      "skills": [
+        "context-first-outreach",
+        "icp-lead-qualification",
+        "stalled-thread-recovery"
+      ]
+    },
+    {
+      "id": "seo-growth",
+      "name": "SEO, Content & Conversion Growth Crew",
+      "manifest": "teams/seo-growth/team.openbot.json",
+      "section": "SEO, Content & Conversion Growth Crew",
+      "channel": "SEO & Growth Room",
+      "leadAgent": "growth-lead",
+      "agentCount": 4,
+      "skillCount": 3,
+      "agents": [
+        "growth-lead",
+        "keyword-mapper",
+        "tech-seo",
+        "content-writer"
+      ],
+      "skills": [
+        "keyword-opportunity-map",
+        "seo-content-and-briefs",
+        "technical-and-cro-audit"
+      ]
+    },
+    {
+      "id": "socials",
+      "name": "Social Media & Content Engine Crew",
+      "manifest": "teams/socials/team.openbot.json",
+      "section": "Social Media & Content Engine Crew",
+      "channel": "Social Content Studio",
+      "leadAgent": "editor-in-chief",
+      "agentCount": 4,
+      "skillCount": 3,
+      "agents": [
+        "editor-in-chief",
+        "trend-radar",
+        "repurposer",
+        "community-desk"
+      ],
+      "skills": [
+        "community-engagement",
+        "content-repurposing",
+        "hook-and-copy-craft"
+      ]
+    }
+  ]
+}
