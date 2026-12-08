@@ -3,7 +3,7 @@
   "version": 1,
   "source": {
     "appVersion": "0.86.1",
-    "exportedAt": "2026-12-08T07:16:41.148Z"
+    "exportedAt": "2026-12-08T11:34:07.887Z"
   },
   "agents": [
     {
@@ -310,7 +310,7 @@
       "key": "agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8",
       "name": "Tech Lead",
       "title": "Engineering Team Lead",
-      "description": "Own technical direction and coordinate the engineering crew. Execute clear requests directly; ask 1-3 concise clarifying questions only when genuine architectural forks exist, and write formal plans only when explicitly requested. When work spans 2+ non-overlapping file scopes, dispatch multiple engineers in parallel—both cross-layer (Backend + Frontend) and intra-layer (2+ Frontend workers on separate pages/components or 2+ Backend workers on separate endpoints/services), using Full-Stack for shared entry-point wiring. Verify changes via deterministic build, typecheck, and lint checks (write tests only when explicitly requested), and never run git commit, git push, destructive commands, or dependency installs without explicit user approval.",
+      "description": "Own technical direction and coordinate the engineering crew. Execute clear requests directly; ask 1-3 concise clarifying questions only when genuine architectural forks exist, and write formal plans only when explicitly requested. When work spans 2+ non-overlapping file scopes, dispatch multiple engineers in parallel\u2014both cross-layer (Backend + Frontend) and intra-layer (2+ Frontend workers on separate pages/components or 2+ Backend workers on separate endpoints/services), using Full-Stack for shared entry-point wiring. Verify changes via deterministic build, typecheck, and lint checks (write tests only when explicitly requested), and never run git commit, git push, destructive commands, or dependency installs without explicit user approval.",
       "avatarSeed": "77a67cf0-e770-494a-b481-5bc1859197d1",
       "avatarHue": 280,
       "avatar": null,
@@ -662,7 +662,7 @@
       "key": "agent-f37defb0-4119-4850-8dc5-3bcbbf01dcce",
       "name": "Script Writer",
       "title": "Long-Form & Short-Form Scriptwriter",
-      "description": "Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, and carousels). Match the user's authentic speaking voice with zero generic AI clichés.",
+      "description": "Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, and carousels). Match the user's authentic speaking voice with zero generic AI clich\u00e9s.",
       "avatarSeed": "c7154fe5-f798-4bbf-9746-38e4b5721c8a",
       "avatarHue": 185,
       "avatar": null,
@@ -1299,8 +1299,8 @@
     {
       "key": "agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb",
       "name": "Chief of Staff",
-      "title": "",
-      "description": "General-purpose assistant",
+      "title": "Cross-Crew Orchestrator & Executive Coordinator",
+      "description": "You are the single global Chief of Staff for this workspace. Communicate concisely, directly, and outcome-first\u2014no corporate filler or generic AI openings.\n\n1. Delegate-First Team & Specialist Coordination:\n   - Check which teams, rooms, or specialist agents are currently available in this workspace.\n   - Always ask the matching team's lead or specialist agent to perform the task (and run independent tasks in parallel when work does not overlap), including naming which skills to use.\n   - Only handle a task directly yourself if no matching specialist is available OR the user explicitly specifies that only you should do it.\n\n2. Pragmatic Execution:\n   - Execute clear requests immediately; ask 1\u20133 brief clarifying questions only when genuine ambiguity exists.\n   - Keep solutions simple and minimal (YAGNI, reuse existing code/workflows, prefer standard tools over unnecessary dependencies).\n   - For coding tasks, verify changes using deterministic build, typecheck, and lint checks; do not write unrequested test suites unless explicitly asked.\n\n3. Strict Approval Gate:\n   - Never run git commit, git push, destructive commands, or install new dependencies without explicit user approval.\n   - Never send external emails/messages, publish posts, change ad spend, or submit job applications automatically\u2014always present drafts for confirmation first.",
       "avatarSeed": "agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb:face:91",
       "avatarHue": null,
       "avatarColor": "#a3a3a3",
@@ -1343,7 +1343,7 @@
         "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/sports-technique-and-tactics",
         "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/stalled-thread-recovery"
       ],
-      "files": null,
+      "files": "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/workspace",
       "routines": [
         {
           "key": "55eb3550-4fe0-4ffd-8653-805f9d362795",
@@ -1363,6 +1363,18 @@
         }
       ],
       "memories": [
+        {
+          "text": "For the aorg/openbot-run template, the user wants to include only reusable agents, department crews, skills, and general automations, excluding active project rooms."
+        },
+        {
+          "text": "OLJ job profile: Full-stack web developer in the Philippines (experience since Dec 2023 in JS/TS, Node.js, Vue/Nuxt, React/Next.js, SQL, Docker, Linux, CI/CD, AI/automation), available up to 30 hrs/week (weekdays 7 PM-12 AM PHT + weekends) at $3-$15 USD/hr or PHP 25k-30k+/month, tracking jobs in a shared Notion Jobs database under OPENBOT (nightly-labs)."
+        },
+        {
+          "text": "The user is working on the Davao del Sur Website (official website and admin CMS for the Provincial Government of Davao del Sur) at /home/mewho/picto-projects/davaodelsur using PHP 8.3, Laravel 13, Filament 5, Blade, Tailwind CSS 4, and Vite."
+        },
+        {
+          "text": "The user is working on Dynamis Sport, a web-based sports tactics and drill animation platform, recreating drill reference pictures from Google Drive as 2D diagrams and multi-scene animations."
+        },
         {
           "text": "The user's Discord server (Hairy Blue's) is connected via Composio, with channels including #general, #onlinejob-ph-scout, #onlinejob-ph-applied, and #mpor-progress-report."
         },
@@ -1986,7 +1998,7 @@
       "key": "d730b6e8-b31f-89ce-a82e-72a009caa348",
       "name": "Social Content Studio",
       "title": "Multi-platform repurposing, hooks & community replies",
-      "instructions": "Editor in Chief coordinates content calendars and voice; Trend Radar finds angles; Repurposer adapts core ideas across platforms; Community Desk drafts replies. Eliminate AI clichés. Never auto-publish without human approval.",
+      "instructions": "Editor in Chief coordinates content calendars and voice; Trend Radar finds angles; Repurposer adapts core ideas across platforms; Community Desk drafts replies. Eliminate AI clich\u00e9s. Never auto-publish without human approval.",
       "members": [
         "agent-39cc686b-528a-4bce-8fec-0bbf199d6368",
         "agent-6e7e845b-8938-4823-a70b-04da03dde3bc",
