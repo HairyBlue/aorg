@@ -17,8 +17,8 @@ Import the entire 9-team organization in one step using [`../template.zip`](../t
 
 ## Step 2: Grant Folder Access (Optional)
 
-1. If you are on Linux or WSL, follow [Linux / WSL Permissions Setup](wsl-permissions.md) so the `openbot` service user can access `/home/$USER`.
-2. Open **Agent settings > Folders** for any agents that need local file access and add your project root (for example `/home/$USER`).
+1. If you are on Linux or WSL, follow [Linux / WSL Permissions Setup](wsl-permissions.md) so the `openbot` service user can access `/home/<USER-HERE>`.
+2. Open **Agent settings > Folders** for any agents that need local file access and add your project root (for example `/home/<USER-HERE>`).
 3. Agents can read and edit files there starting on the next message.
 
 ---

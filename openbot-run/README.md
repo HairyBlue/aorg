@@ -50,4 +50,4 @@ openbot-run/
 
 1. Read [Installation](docs/installation.md), [Platform Guide](docs/guide.md), and [Linux / WSL Permissions Setup](docs/wsl-permissions.md).
 2. In OpenBot, open **Server settings > Import > Another OpenBot computer (Transfer)** and select [`template.zip`](template.zip).
-3. Add your project folders (for example `/home/$USER`) under **Agent settings > Folders** for any agents that need local file access.
+3. Add your project folders (for example `/home/<USER-HERE>`) under **Agent settings > Folders** for any agents that need local file access.
