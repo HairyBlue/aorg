@@ -3,7 +3,7 @@
   "version": 1,
   "source": {
     "appVersion": "0.86.1",
-    "exportedAt": "2026-12-08T05:51:15.601Z"
+    "exportedAt": "2026-12-08T07:16:41.148Z"
   },
   "agents": [
     {
@@ -1344,8 +1344,37 @@
         "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/stalled-thread-recovery"
       ],
       "files": null,
-      "routines": [],
+      "routines": [
+        {
+          "key": "55eb3550-4fe0-4ffd-8653-805f9d362795",
+          "name": "OpenBot Release Check",
+          "instruction": "Check the official OpenBot GitHub repository (`https://github.com/nightly-labs/openbot`) for a new release.\n\n1. Fetch the latest release from `https://api.github.com/repos/nightly-labs/openbot/releases/latest` (or `https://github.com/nightly-labs/openbot/releases` as fallback) using `curl` and read its `tag_name`, `name`, `published_at`, `html_url`, and release notes summary.\n2. Read `/var/lib/openbot/OpenBot/Agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/openbot-last-release.txt` (if missing, save the current latest `tag_name` as the baseline and call `openbot.routine_no_update` without alerting Discord).\n3. Compare the latest GitHub release tag against the saved baseline tag.\n4. If the latest GitHub release is newer than the saved tag (and not a draft or prerelease), send a concise alert via Composio `DISCORDBOT_CREATE_MESSAGE` to `#general` (channel ID `1192296817925296163`) on the Hairy Blue's Discord server (`1192296817925296159`) mentioning the new version tag, release date, key highlights, and clickable release link.\n5. Only after the Discord message is confirmed sent, update `/var/lib/openbot/OpenBot/Agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/openbot-last-release.txt` with the newly notified tag.\n6. If there is no new release since the saved tag, do not ping Discord and call `openbot.routine_no_update`.\n7. If checking GitHub or posting to Discord fails, do not update the saved tag and report the exact failure.",
+          "active": false,
+          "timezone": "Asia/Manila",
+          "schedule": {
+            "amount": 8,
+            "anchorAt": "2026-12-08T15:00:00+08:00",
+            "kind": "interval",
+            "unit": "hours"
+          },
+          "limitPolicy": "wait",
+          "missedPolicy": "skip",
+          "runIn": "chat"
+        }
+      ],
       "memories": [
+        {
+          "text": "The user's Discord server (Hairy Blue's) is connected via Composio, with channels including #general, #onlinejob-ph-scout, #onlinejob-ph-applied, and #mpor-progress-report."
+        },
+        {
+          "text": "In documentation, the user prefers using /home/<USER-HERE> as the user placeholder instead of $USER or <user>."
+        },
+        {
+          "text": "The user's local timezone is Asia/Manila."
+        },
+        {
+          "text": "The user's GitHub repository is HairyBlue/aorg.git (local path /home/mewho/ai-stuff/aorg, including openbot-run)."
+        },
         {
           "text": "The user maintains a portable OpenBot template repository at /home/mewho/ai-stuff/aorg/openbot."
         }
@@ -1359,7 +1388,21 @@
     }
   ],
   "settings": {
-    "mcpServers": [],
+    "mcpServers": [
+      {
+        "id": "",
+        "name": "composio",
+        "transport": "http",
+        "enabled": true,
+        "command": "",
+        "args": [],
+        "env": [],
+        "envPassthrough": [],
+        "workingDirectory": "",
+        "url": "https://connect.composio.dev/mcp",
+        "headers": []
+      }
+    ],
     "customProviders": [],
     "customAgents": [],
     "sidebarSections": [
@@ -1490,13 +1533,228 @@
     "cleared": [],
     "workflows": [
       {
-        "title": "Untitled workflow",
+        "title": "Daily OnlineJobs.ph Scout & Auto Apply",
         "graph": {
-          "nodes": [],
-          "edges": [],
+          "nodes": [
+            {
+              "id": "trigger-b4ee91fd-6d04-4cad-bff6-acdc2308f2a4",
+              "kind": "trigger",
+              "at": {
+                "x": 0,
+                "y": 0
+              },
+              "fields": {
+                "trigger": "schedule",
+                "timezone": "Asia/Manila"
+              },
+              "schedule": {
+                "kind": "custom",
+                "expression": "0 23,1,3,5,7 * * *"
+              }
+            },
+            {
+              "id": "agent-c684afc8-7df2-4a1f-a379-46ac16c6a425",
+              "kind": "agent",
+              "at": {
+                "x": 440,
+                "y": 0
+              },
+              "fields": {
+                "agentId": "agent-ce32eef6-8894-4c39-913a-3b3e012f6451",
+                "answer": "eligible_count: number\nsummary: text",
+                "task": "Scout OnlineJobs.ph via openbot_browser and check the shared Notion job tracker via Composio to deduplicate listings. Apply Strict No Senior Roles (skip Senior, Sr., Staff, Principal, Lead, Architect, Head, Manager/Director, or 5+ years), NO marketing/sales/creator/community-mod, technical-only transferable VA scope, and exclude Lion Fountain LLC and Webugo. Save qualified leads to Notion and return eligible_count and summary."
+              }
+            },
+            {
+              "id": "condition-3265c64f-b218-4095-8512-1971e41064e1",
+              "kind": "condition",
+              "at": {
+                "x": 910,
+                "y": 0
+              },
+              "fields": {
+                "check": "eligible_count > 0"
+              }
+            },
+            {
+              "id": "agent-24419337-f434-46e2-b4e7-6c05f4b495d6",
+              "kind": "agent",
+              "at": {
+                "x": 1330,
+                "y": 0
+              },
+              "fields": {
+                "agentId": "agent-ce32eef6-8894-4c39-913a-3b3e012f6451",
+                "task": "Review eligible jobs from the Notion tracker and apply via openbot_browser using Nicki's verified URLs (Portfolio https://hairyblue.pages.dev, GitHub https://github.com/HairyBlue, Resume https://drive.google.com/file/d/14RxmAnvkrXEzNDr2bGZ3Df2D-ch7AYIl/view?usp=sharing). Use 1-3 Apply Points (never auto-apply if employer specifies points or remaining balance <= 10). Write 2-4 casual plain sentences (50-100 words, 1 short sentence per screening question, zero corporate filler, zero em-dashes, sign off \"Thanks, Nicki\"). Update Notion and output a concise summary of applied, skipped, paused, and remaining Apply Points."
+              }
+            },
+            {
+              "id": "output-2217d84e-3dea-4b06-bfb8-fe8a8d5af760",
+              "kind": "output",
+              "at": {
+                "x": 1800,
+                "y": 0
+              },
+              "fields": {
+                "target": "channel",
+                "connectionId": "unlinked",
+                "placeId": ""
+              }
+            },
+            {
+              "id": "output-4c0588f2-1c44-4502-b1ae-fb1ada696c2a",
+              "kind": "output",
+              "at": {
+                "x": 1345,
+                "y": 352
+              },
+              "fields": {
+                "target": "channel",
+                "connectionId": "unlinked",
+                "message": "{{summary}}",
+                "placeId": ""
+              }
+            }
+          ],
+          "edges": [
+            {
+              "id": "trigger-b4ee91fd-6d04-4cad-bff6-acdc2308f2a4>agent-c684afc8-7df2-4a1f-a379-46ac16c6a425:text",
+              "from": "trigger-b4ee91fd-6d04-4cad-bff6-acdc2308f2a4",
+              "to": "agent-c684afc8-7df2-4a1f-a379-46ac16c6a425",
+              "type": "text"
+            },
+            {
+              "id": "agent-c684afc8-7df2-4a1f-a379-46ac16c6a425>condition-3265c64f-b218-4095-8512-1971e41064e1:text",
+              "from": "agent-c684afc8-7df2-4a1f-a379-46ac16c6a425",
+              "to": "condition-3265c64f-b218-4095-8512-1971e41064e1",
+              "type": "text"
+            },
+            {
+              "id": "condition-3265c64f-b218-4095-8512-1971e41064e1.yes>agent-24419337-f434-46e2-b4e7-6c05f4b495d6:text",
+              "from": "condition-3265c64f-b218-4095-8512-1971e41064e1",
+              "to": "agent-24419337-f434-46e2-b4e7-6c05f4b495d6",
+              "type": "text",
+              "branch": "yes"
+            },
+            {
+              "id": "agent-24419337-f434-46e2-b4e7-6c05f4b495d6>output-2217d84e-3dea-4b06-bfb8-fe8a8d5af760:text",
+              "from": "agent-24419337-f434-46e2-b4e7-6c05f4b495d6",
+              "to": "output-2217d84e-3dea-4b06-bfb8-fe8a8d5af760",
+              "type": "text"
+            },
+            {
+              "id": "condition-3265c64f-b218-4095-8512-1971e41064e1.no>output-4c0588f2-1c44-4502-b1ae-fb1ada696c2a:text",
+              "from": "condition-3265c64f-b218-4095-8512-1971e41064e1",
+              "to": "output-4c0588f2-1c44-4502-b1ae-fb1ada696c2a",
+              "type": "text",
+              "branch": "no"
+            }
+          ],
           "strokes": []
         },
-        "format": 1
+        "format": 2,
+        "relink": true
+      },
+      {
+        "title": "Friday MPOR/SPOR Rollup",
+        "graph": {
+          "nodes": [
+            {
+              "id": "trigger-cf5dc20b-7bba-45ed-b514-23602fd22b7d",
+              "kind": "trigger",
+              "at": {
+                "x": 0,
+                "y": 0
+              },
+              "fields": {
+                "trigger": "schedule",
+                "timezone": "Asia/Manila"
+              },
+              "schedule": {
+                "kind": "weekly",
+                "time": "16:30",
+                "weekday": 5
+              }
+            },
+            {
+              "id": "agent-0f20da7e-103f-4bee-a645-9e62baa757ac",
+              "kind": "agent",
+              "at": {
+                "x": 440,
+                "y": 0
+              },
+              "fields": {
+                "agentId": "agent-c16610bb-8d4d-4543-a24e-004821d7d364",
+                "task": "Draft the Friday MPOR/SPOR rollup using your mpor-progress-report skill, selected office rows, units, and actual dates; reuse approved facts. Do not force four monthly buckets or seven TSV fields. Propose distinct completed-progress counts with a breakdown for employee confirmation; unknowns remain Pending, never zero. OT plans do not prove completion. Never invent mandates, Quality/Timeliness ratings, or formulas, publish a sheet, or write files without approval."
+              }
+            },
+            {
+              "id": "agent-cbf41b6b-619a-48a9-8763-f577f981d322",
+              "kind": "agent",
+              "at": {
+                "x": 910,
+                "y": 0
+              },
+              "fields": {
+                "agentId": "agent-723a96d9-3c6d-43c7-bff7-e780e7a4251d",
+                "task": "Prepare a concise weekly/Kanban summary companion alongside the MPOR/SPOR rollup without duplicating facts."
+              }
+            },
+            {
+              "id": "approval-f05fdf22-64df-44e7-a457-0d156e452baa",
+              "kind": "approval",
+              "at": {
+                "x": 1380,
+                "y": 0
+              },
+              "fields": {
+                "question": "Approve the Friday MPOR/SPOR rollup and post the summary notice to #mpor-progress-report?"
+              }
+            },
+            {
+              "id": "output-715792d3-4da0-42fd-a40f-036ccb3beb74",
+              "kind": "output",
+              "at": {
+                "x": 1800,
+                "y": 0
+              },
+              "fields": {
+                "target": "channel",
+                "connectionId": "unlinked",
+                "placeId": ""
+              }
+            }
+          ],
+          "edges": [
+            {
+              "id": "trigger-cf5dc20b-7bba-45ed-b514-23602fd22b7d>agent-0f20da7e-103f-4bee-a645-9e62baa757ac:text",
+              "from": "trigger-cf5dc20b-7bba-45ed-b514-23602fd22b7d",
+              "to": "agent-0f20da7e-103f-4bee-a645-9e62baa757ac",
+              "type": "text"
+            },
+            {
+              "id": "agent-0f20da7e-103f-4bee-a645-9e62baa757ac>agent-cbf41b6b-619a-48a9-8763-f577f981d322:text",
+              "from": "agent-0f20da7e-103f-4bee-a645-9e62baa757ac",
+              "to": "agent-cbf41b6b-619a-48a9-8763-f577f981d322",
+              "type": "text"
+            },
+            {
+              "id": "agent-cbf41b6b-619a-48a9-8763-f577f981d322>approval-f05fdf22-64df-44e7-a457-0d156e452baa:text",
+              "from": "agent-cbf41b6b-619a-48a9-8763-f577f981d322",
+              "to": "approval-f05fdf22-64df-44e7-a457-0d156e452baa",
+              "type": "text"
+            },
+            {
+              "id": "approval-f05fdf22-64df-44e7-a457-0d156e452baa>output-715792d3-4da0-42fd-a40f-036ccb3beb74:text",
+              "from": "approval-f05fdf22-64df-44e7-a457-0d156e452baa",
+              "to": "output-715792d3-4da0-42fd-a40f-036ccb3beb74",
+              "type": "text"
+            }
+          ],
+          "strokes": []
+        },
+        "format": 1,
+        "relink": true
       }
     ]
   },
