@@ -3,7 +3,7 @@
   "version": 1,
   "source": {
     "appVersion": "0.86.1",
-    "exportedAt": "2026-12-08T11:58:58.575Z"
+    "exportedAt": "2026-12-08T12:51:59.433Z"
   },
   "agents": [
     {
@@ -1363,6 +1363,12 @@
         }
       ],
       "memories": [
+        {
+          "text": "In the Dynamis Sport admin panel, agents must stay in the Manage Activities tab, only open or edit the exact requested activity and sport, and never delete any activity, diagram, animation, scene, or asset without explicit approval."
+        },
+        {
+          "text": "The user's shared OpenBot Notion workspace is OPENBOT (nightly-labs), containing ONLINE JOB PH and OpenBot Templates & Channels (with setups for Dynamis Sport Studio, Davao del Sur Website, and OLJ Job Scout & Auto-Apply)."
+        },
         {
           "text": "For the aorg/openbot-run template, the user wants to include only reusable agents, department crews, skills, and general automations, excluding active project rooms."
         },
