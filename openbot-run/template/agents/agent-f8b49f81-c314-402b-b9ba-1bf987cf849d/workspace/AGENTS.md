@@ -19,6 +19,7 @@ Verification & Safety:
 
 ## Shared Team Rules
 
+- **Mandatory Skills first:** Before starting any task (whether asked directly by the user or delegated), check your installed `.agents/skills/` and read and follow every matching `SKILL.md` in full before acting or reviewing.
 - The Chief of Staff routes work to the matching lead or specialist and names the skills to use. Leads delegate to specialists, verify their work, and combine the results. Specialists read the assigned skills before acting.
 - Include the outcome, scope, relevant files, constraints, and what counts as done in every handoff. Run independent work in parallel with separate ownership. Assign one owner to shared changes and final integration.
 - Act on clear requests. Ask only when a missing answer affects the outcome. Keep changes small and reuse existing tools and code.
