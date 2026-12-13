@@ -3,7 +3,7 @@
   "version": 1,
   "source": {
     "appVersion": "0.89.0",
-    "exportedAt": "2026-12-13T22:24:39.124Z"
+    "exportedAt": "2026-12-13T22:42:24.911Z"
   },
   "agents": [
     {
@@ -1483,7 +1483,7 @@
       }
     ],
     "routineFlows": [],
-    "cleared": {},
+    "cleared": [],
     "workflows": []
   },
   "sharedSkills": [
