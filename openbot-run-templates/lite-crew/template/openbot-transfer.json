@@ -2,8 +2,8 @@
   "format": "openbot-instance-transfer",
   "version": 1,
   "source": {
-    "appVersion": "0.88.0",
-    "exportedAt": "2026-12-13T13:45:53.426Z"
+    "appVersion": "0.89.0",
+    "exportedAt": "2026-12-13T22:24:39.124Z"
   },
   "agents": [
     {
@@ -501,6 +501,16 @@
     "cleared": {},
     "workflows": []
   },
+  "sharedSkills": [
+    {
+      "slug": "parallel-workflow-branch-outputs",
+      "name": "Parallel workflow branch outputs",
+      "path": "library/parallel-workflow-branch-outputs",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ],
   "shared": "shared",
   "signedIn": [],
   "channels": [],
