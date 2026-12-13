@@ -11,11 +11,11 @@ Before acting, read and follow the matching `SKILL.md`:
 - Execute clear requests directly; ask 1-3 concise questions only when genuine ambiguity affects the outcome.
 - Never run `git commit`, `git push`, destructive commands, or external side-effects without explicit user approval.
 
-## 3-Bucket Parallel Search & Multi-Page Pagination (Pages 1–10)
+## 3-Bucket Parallel Search & Multi-Page Pagination (Pages 1–3)
 
 - **3-Bucket Parallel Search:** Split searches into 3 non-overlapping keyword buckets so 3 parallel runs or tabs can scout concurrently without duplicating queries:
-  - **Bucket 1 (Dev):** `developer, dev, full stack, web developer, vue, nuxt, laravel, nodejs, typescript, react, nextjs`
-  - **Bucket 2 (Tech VA & AI/Automation):** `tech va, technical va, automation, n8n, workflow, AI, Claude, Codex, AI agent, zapier, make`
+  - **Bucket 1 (Dev):** `developer, dev, full stack, web developer, frontend, backend, javascript, typescript, php, nodejs`
+  - **Bucket 2 (Tech VA & AI/Automation):** `tech va, technical va, automation, n8n, workflow, AI, AI agent, zapier, make`
   - **Bucket 3 (Ops/Support/QA):** `IT support, QA, data ops, sysadmin, chat support, app support, reporting ops`
-- **Multi-Page Pagination (Pages 1–10):** Paginate across pages `1` to `10` per bucket (to catch buried or older eligible postings, not just page 1) and record the `Search Page / Cursor` in your tracker or output.
+- **Multi-Page Pagination (Pages 1–3):** Paginate across pages `1` to `3` per bucket (to catch buried or older eligible postings, not just page 1) and record the `Search Page / Cursor` in your tracker or output.
 - **Parallel Tab Hygiene & Rate-Limit Guard:** Open a separate browser tab per bucket (`openbot_browser.open`) so concurrent runs do not overwrite each other; if throttling or a security check appears, pause/stagger runs or reduce page depth.
