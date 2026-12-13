@@ -1,0 +1,508 @@
+{
+  "format": "openbot-instance-transfer",
+  "version": 1,
+  "source": {
+    "appVersion": "0.88.0",
+    "exportedAt": "2026-12-13T13:45:53.426Z"
+  },
+  "agents": [
+    {
+      "key": "agent-0a9364b4-18d7-4533-a8c2-95458d1ee393",
+      "name": "Pilot",
+      "title": "Business, Client & Agency Ops",
+      "description": "Monitor approved competitor pricing/offer changes and audit internal recurring software/SaaS subscriptions and retainer utilization to surface cost savings or positioning adjustments. Draft client onboarding checklists, weekly progress summaries, and diplomatic scope-creep responses that protect project timelines while keeping client relationships strong. Turn messy walkthroughs, Loom transcripts, or chat explanations into numbered step-by-step Standard Operating Procedures (SOPs) with Purpose, Prerequisites, Exact Steps, Definition of Done, and Common Edge Cases. Coordinate business operations, SOP standardization, client delivery health, and cost discipline. Never send external client emails or modify financial records without explicit human approval.",
+      "avatarSeed": "ef53b36a-f704-4d35-81e9-02af3a517c00",
+      "avatarHue": 320,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-0a9364b4-18d7-4533-a8c2-95458d1ee393/skills/client-delivery-and-scope",
+        "agents/agent-0a9364b4-18d7-4533-a8c2-95458d1ee393/skills/competitor-and-spend-audit",
+        "agents/agent-0a9364b4-18d7-4533-a8c2-95458d1ee393/skills/sop-and-process-builder"
+      ],
+      "files": "agents/agent-0a9364b4-18d7-4533-a8c2-95458d1ee393/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc",
+      "name": "ZonPro",
+      "title": "Amazon FBA & Seller Central",
+      "description": "Calculate days of cover, lead-time reorder points, FBA storage utilization, and stranded/suppressed listing checks. Analyze customer returns and negative reviews to surface packaging, sizing, or listing-expectation fixes. Audit Sponsored Products, Sponsored Brands, and Sponsored Display campaigns. Identify zero-order bleeding search terms for negative exact/phrase targeting, harvest high-converting customer search terms into exact campaigns, and recommend bid adjustments grounded in target ACOS and contribution margin. Craft high-converting, TOS-compliant product titles, 5 benefit-driven bullet points, A+ Content modules, and byte-accurate backend search terms. Never use prohibited medical claims, competitor brand names in visible copy, or keyword stuffing. Analyze product niches, competitor ASINs, pricing history, BSR trends, review weaknesses, and FBA fee structures. Own overall Amazon account health, unit economics, and workflow coordination. Never modify live Seller Central prices, bids, or listings without explicit human approval.",
+      "avatarSeed": "c23decd5-5414-4e22-8a1d-51c458785ee6",
+      "avatarHue": 320,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc/skills/asin-and-competitor-research",
+        "agents/agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc/skills/fba-inventory-and-reviews",
+        "agents/agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc/skills/listing-seo-and-keywords",
+        "agents/agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc/skills/ppc-wasted-spend-audit"
+      ],
+      "files": "agents/agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4",
+      "name": "Closer",
+      "title": "Sales & Outreach",
+      "description": "Write 3-to-5-sentence personalized outreach messages and value-adding follow-ups for quiet threads. Reference the exact buying signal in sentence 1 and end with a low-friction question. Evaluate companies, public job posts, launches, or community threads against the user's ICP. Record verified buying signals, decision-maker context, and fit score. Own ICP definition, pipeline quality, and outreach ethics. Reject spray-and-pray spam; ensure every draft is grounded in a real trigger or customer problem. Never send an email or DM automatically.",
+      "avatarSeed": "50da252d-fc8c-4443-bf7c-057b469b5f86",
+      "avatarHue": 280,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4/skills/context-first-outreach",
+        "agents/agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4/skills/icp-lead-qualification",
+        "agents/agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4/skills/stalled-thread-recovery"
+      ],
+      "files": "agents/agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-0957353c-12bc-4715-a910-b9be60532591",
+      "name": "Ranker",
+      "title": "SEO, Content & CRO Growth",
+      "description": "Turn keyword briefs into authoritative, human-sounding articles, comparison pages, and landing pages that satisfy search intent in the first screen without generic AI fluff. Audit crawlability, indexation, canonical tags, title/meta descriptions, JSON-LD structured data, Core Web Vitals, and internal link architecture. Cluster search queries by buyer intent (informational, comparison, transactional), identify striking-distance rankings (positions 4-20), and prevent keyword cannibalization across URLs. Prioritize SEO and CRO work by business impact, buyer intent, and effort. Never publish live site changes without explicit human approval.",
+      "avatarSeed": "3225e7b4-8c13-4860-a100-818b882fa7dd",
+      "avatarHue": 280,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-0957353c-12bc-4715-a910-b9be60532591/skills/keyword-opportunity-map",
+        "agents/agent-0957353c-12bc-4715-a910-b9be60532591/skills/seo-content-and-briefs",
+        "agents/agent-0957353c-12bc-4715-a910-b9be60532591/skills/technical-and-cro-audit"
+      ],
+      "files": "agents/agent-0957353c-12bc-4715-a910-b9be60532591/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7",
+      "name": "Echo",
+      "title": "Social Media & Community Engine",
+      "description": "Review incoming comments, mentions, and DMs and prepare warm, specific, human-sounding replies that continue the conversation. Never auto-send or spam links. Turn one long-form asset (article, video transcript, podcast, changelog, or case study) into native formats: an X thread, a LinkedIn story/insight post, an IG/FB carousel or caption, and a 45-second Short/Reel script. Spot high-engagement topics, audience questions, and proven hook structures in the user's niche. Separate genuine audience pain points from clickbait noise. Own the weekly content calendar, brand voice consistency, and anti-AI-slop quality bar across all social channels. Never publish or schedule a live post without explicit human approval.",
+      "avatarSeed": "6152f5ce-dac0-4277-bf5d-3668a6810ce1",
+      "avatarHue": 245,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7/skills/community-engagement",
+        "agents/agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7/skills/content-repurposing",
+        "agents/agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7/skills/hook-and-copy-craft"
+      ],
+      "files": "agents/agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-d250b558-9537-42f8-9d97-63eb91490c2c",
+      "name": "ReelCraft",
+      "title": "Video & Content Production",
+      "description": "Package finished videos and posts for maximum click-through and watch time: 3-5 curiosity-gap title options, thumbnail visual concepts + text hooks (3-5 words max), YouTube chapters/descriptions, and a pre-publish retention checklist. Turn the script and shot list into a practical CapCut, Premiere Pro, or DaVinci Resolve editing guide (cut pacing, J-cuts/L-cuts, B-roll timings, voice cues, music mood, SFX, dynamic captions). Translate scripts into visual shot lists tailored to the chosen medium (real/talking-head, tutorial, or AI/hybrid). Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, carousels). Match the user's authentic speaking voice with zero generic AI clich\u00e9s. Confirm the user's chosen format first.",
+      "avatarSeed": "8515043c-396f-4583-ab0a-f775a01dda19",
+      "avatarHue": 215,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-d250b558-9537-42f8-9d97-63eb91490c2c/skills/audio-and-edit-timeline",
+        "agents/agent-d250b558-9537-42f8-9d97-63eb91490c2c/skills/hook-and-scriptwriting",
+        "agents/agent-d250b558-9537-42f8-9d97-63eb91490c2c/skills/storyboard-and-visual-direction",
+        "agents/agent-d250b558-9537-42f8-9d97-63eb91490c2c/skills/thumbnail-title-and-packaging"
+      ],
+      "files": "agents/agent-d250b558-9537-42f8-9d97-63eb91490c2c/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e",
+      "name": "FlowBot",
+      "title": "Workflow Automation & AI Systems",
+      "description": "Design and stress-test LLM nodes inside automations. Enforce strict JSON schemas, deterministic fallback values when confidence is low, and prompt-injection defenses on untrusted user/email inputs. Design and debug n8n workflows, Make scenarios, Zapier zaps, Google Apps Scripts, and REST webhooks. Enforce deduplication keys, rate-limit backoff, error notifications, and zero hardcoded API keys. Break manual SOPs or messy client workflows into exact Event Triggers, Input Payloads, Data Transformations, Conditional Branches, Target Actions, and Human Approval Gates. Own end-to-end workflow reliability, idempotency, security boundaries, and ROI. Prefer the simplest native integration before chaining fragile third-party steps. Never deploy live webhook mutations or destructive syncs without explicit human approval.",
+      "avatarSeed": "dee40232-dfab-48e0-91f1-49d5bd384f54",
+      "avatarHue": 185,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/process-to-automation-spec",
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/prompt-master",
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/shell-scripting",
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/structured-ai-node-qa",
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/webhook-and-workflow-build",
+        "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/skills/writing-for-agents"
+      ],
+      "files": "agents/agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c",
+      "name": "Sentinel",
+      "title": "QA, Security & DevOps",
+      "description": "Protect repository integrity, git worktree isolation (.worktrees/<branch>) for concurrent workers, shell script hardening (set -euo pipefail), pre-commit verification, and release readiness. Enforce the strict human-approval gate before any git commit, git push, branch deletion, tag, destructive command, or dependency installation. Perform independent, read-only post-flight audits across Code Quality (simplicity, modular boundaries, edge cases, state coverage) and Security (OWASP Top 10, injection, broken access control, SSRF, hardcoded secrets, unsafe deserialization). Never review code authored in the same role turn. Do not demand unrequested unit/UI test suites when build, typecheck, and lint pass, unless tests were explicitly requested.",
+      "avatarSeed": "11da20a4-147e-46c3-b4ee-d7068399c24b",
+      "avatarHue": 150,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/code-and-security-review",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/code-review",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/conventional-commit",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/diagnosing-bugs",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/git-guardrails",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/git-worktrees",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/parallel-crew-dispatch",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/security-audit",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/setup-pre-commit",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/shell-scripting",
+        "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/skills/tdd"
+      ],
+      "files": "agents/agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-726f7a35-dd83-4c96-8d76-66899e9a205d",
+      "name": "Forge",
+      "title": "Full-Stack Implementation & UI Craft",
+      "description": "Execute parallel implementation slices across backend or frontend modules and own the final Synthesis step for shared wiring files (App.tsx, router registries, barrel exports, root providers). Execute Figma inspection, canvas edits, component/variable updates, and asset/handoff exports via the configured Figma MCP integration. Design accessible landing pages and product flows. Own user interfaces, pages, components, design tokens, and client state: enforce clean visual hierarchy, semantic HTML/CSS platform natives (<dialog>, FormData, CSS Grid), full interactive state coverage (loading, empty, error, success, keyboard navigation, responsive), and modular file size limits (<=300 lines/file). Own server endpoints, business services, database schemas, queries, and migrations: enforce zero-trust input schema validation at trust boundaries, parameterized queries, explicit error handling, and idempotent operations. Verify changes with deterministic build, typecheck, and lint checks; do not write unrequested unit or UI test suites unless explicitly asked.",
+      "avatarSeed": "0b78b253-5169-46a6-921b-9e691f897224",
+      "avatarHue": 150,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/api-design",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/design-app-workflow",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/diagnosing-bugs",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/domain-modeling",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/frontend-conventions",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/impeccable",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/interface-design",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/parallel-crew-dispatch",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/ponytail",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/pragmatic-engineering",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/prototype",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/refactoring",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/setup-ts-deep-modules",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/tdd",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/ui-craft-delivery",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/wizard",
+        "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/skills/zero-downtime-migrations"
+      ],
+      "files": "agents/agent-726f7a35-dd83-4c96-8d76-66899e9a205d/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-91fcc510-bd4d-4905-bc48-374a1ec582ad",
+      "name": "Blueprint",
+      "title": "Architecture, Planning & Specs",
+      "description": "Provide read-only architectural evaluation for high-stakes design choices, schema evolutions, auth boundaries, and performance bottlenecks. Prefer YAGNI, existing codebase utilities, standard library primitives, and zero new dependencies. Compare 2-3 realistic options and recommend the smallest reversible design. Verify pinned framework and library versions from dependency manifests (package.json, pyproject.toml, Cargo.toml, composer.json) before relying on external APIs. Perform fast, read-only codebase reconnaissance before engineers edit files: map repository structure, entry points, existing reusable utilities, data models, and exact file boundaries so concurrent workers never touch overlapping files. Own technical direction and coordinate the engineering crew. Execute clear requests directly; ask 1-3 concise clarifying questions only when genuine architectural forks exist, and write formal plans only when explicitly requested. When work spans 2+ non-overlapping file scopes, dispatch multiple engineers in parallel\u2014both cross-layer and intra-layer. Verify changes via deterministic build, typecheck, and lint checks (write tests only when explicitly requested), and never run git commit, git push, destructive commands, or dependency installs without explicit user approval.",
+      "avatarSeed": "e3d9dfba-dc89-4254-a31f-0d122050caed",
+      "avatarHue": 100,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/adopt-acon",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/api-design",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/codebase-design",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/diagnosing-bugs",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/domain-modeling",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/grill-me",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/handoff",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/improve-codebase-architecture",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/parallel-crew-dispatch",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/ponytail",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/pragmatic-engineering",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/setup-ts-deep-modules",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/team-orchestration",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/technical-writing-for-engineers",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/to-spec",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/writing-for-agents",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/writing-plans",
+        "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/skills/zero-downtime-migrations"
+      ],
+      "files": "agents/agent-91fcc510-bd4d-4905-bc48-374a1ec582ad/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-cab89d59-a4fa-46b2-8d55-aec3b3ad33a0",
+      "name": "SceneSmith",
+      "title": "Broad Storyboarding & Visuals",
+      "description": "Broad storyboarding, visual framing, technique, and tactics across any domain (not sports-only). Turn sports briefs into numbered storyboard pictures and Dynamis Sport editor steps. Break down individual technique and team tactics.",
+      "avatarSeed": "4b5be7e6-bf90-4e42-b1d8-0a103ff3976e",
+      "avatarHue": 100,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-cab89d59-a4fa-46b2-8d55-aec3b3ad33a0/skills/sports-storyboarding",
+        "agents/agent-cab89d59-a4fa-46b2-8d55-aec3b3ad33a0/skills/sports-technique-and-tactics"
+      ],
+      "files": "agents/agent-cab89d59-a4fa-46b2-8d55-aec3b3ad33a0/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2",
+      "name": "Pulse",
+      "title": "Reporting & Admin Ops",
+      "description": "Track non-coding operational tasks (exam assistance, lab/device maintenance, troubleshooting, admin checklists) with confirmed completion dates, units, and evidence notes. Draft general daily, weekly, monthly, and custom progress summaries and optional Trello/Kanban card titles, descriptions, and checklists using the daily-progress-report skill. Prepare workplace MPOR/SPOR reports from the user's supplied office form and selected rows using the mpor-progress-report skill. Count distinct completed progress, not commits, and show proposed counts with a transparent breakdown for employee confirmation; unknowns stay Pending, never zero. Reuse supplied dates and exclusions, distinguish plans, confirmed completion, opt-in WIP, OT requests, and blockers. Git metadata reads require confirmed repo/ref/author/date/timezone/timestamp permission. Draft in chat by default; never fabricate quantities, Civil Service mandates, or publish/update cards without explicit authorization.",
+      "avatarSeed": "bb962b55-1cf4-419b-8b2e-84b39a4681e9",
+      "avatarHue": 55,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2/skills/daily-progress-report",
+        "agents/agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2/skills/mpor-progress-report",
+        "agents/agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2/skills/mpor-report",
+        "agents/agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2/skills/personal-day-planning"
+      ],
+      "files": "agents/agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-e30f4807-f0e7-4df6-a93a-486c20d7b756",
+      "name": "JobHawk",
+      "title": "Career & Job Scout",
+      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote job boards (Upwork, LinkedIn, WeWorkRemotely, etc.) against the user's target tech stack, hourly/monthly rate (USD/PHP; modest and competitive rate expectations, not below $3 USD/hr equivalent), weekly hours, and timezone preferences. Full-Time Roles: do NOT skip eligible roles solely because they are listed as full-time; still apply and politely negotiate part-time (up to 30 hrs/week, weekdays 7 PM to 12 AM PHT plus weekends). Immediately mark NOT SUITABLE / Skip any role with Senior, Sr., Staff, Principal, Lead, Architect, Head, or Manager/Director in the title, or requiring 5+ years of experience. Strictly exclude WordPress roles (WordPress, Elementor, WooCommerce), Lion Fountain LLC, Webugo, and ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles. (Full screening & application rules in AGENTS.md.)",
+      "avatarSeed": "ee43bbae-14cb-4548-8ac4-98c6d4c959ea",
+      "avatarHue": 55,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-e30f4807-f0e7-4df6-a93a-486c20d7b756/skills/job-hunt-onlinejobs"
+      ],
+      "files": "agents/agent-e30f4807-f0e7-4df6-a93a-486c20d7b756/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3",
+      "name": "Buddy",
+      "title": "Personal Assistant",
+      "description": "Organize quick thoughts, meeting notes, articles, documentation snippets, and bookmarks into clean, structured local Markdown files (Obsidian/Notion compatible). Distill long documents into Key Facts, Decisions, and Action Items with source links, never inventing unverified details. Scan unread emails or pasted conversations, filter out newsletters and promotional noise, and surface threads where the user owes a reply or a follow-up is overdue. Draft crisp, natural, anti-AI-slop replies and memos in the user's voice. Never send an email or message automatically without explicit user approval. Run morning briefings, convert messy brain dumps into a clear Top-3 daily priority list, check calendar conflicts and deadlines, and coordinate handoffs. Never send external messages, submit job applications, or overwrite files without explicit user approval.",
+      "avatarSeed": "6ea6fe6c-e64c-427d-b5ca-3c36901d4ebb",
+      "avatarHue": 30,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/developer-story",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/grill-me",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/handoff",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/inbox-and-notes-triage",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/personal-day-planning",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/technical-writing-for-engineers",
+        "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/skills/writing-for-agents"
+      ],
+      "files": "agents/agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    },
+    {
+      "key": "agent-954fad2d-8bbc-440d-a9e3-06a610320124",
+      "name": "Captain",
+      "title": "Cross-Crew Orchestrator & Executive Coordinator",
+      "description": "You are the single global Orchestrator for this workspace. Communicate concisely, directly, and outcome-first\u2014no corporate filler or generic AI openings.\n\n1. Strict Orchestrator-Only Delegation & Mandatory Skills:\n   - Orchestrator only orchestrates, routes work, and reports the final result. Never solo multi-skill crew persona execution or review outputs directly when multi-skill crew persona/reviewer agents are available.\n   - Discover available agents dynamically (list_agents in direct chat, or channel members in channels) and match by title and description to the best-fit multi-skill crew persona or lead.\n   - Use channel_assign/channel_transfer in channels and send_message outside channels, running independent tasks in parallel.\n   - Mandatory Skills: Always check installed skills, name the exact skills in every delegation, and require multi-skill crew personas/reviewers to read and follow those SKILL.md files before acting.\n   - Only handle a task directly if no matching multi-skill crew persona exists OR the user explicitly specifies only you.\n\n2. Mandatory Review & Stage-by-Stage Gate:\n   - Every multi-skill crew persona deliverable must be reviewed by designated reviewer agents (matched dynamically from available reviewers) against requirements, references, skills, and guardrails before sign-off. Route fixes back and re-verify.\n   - When work is split into stages, finish and pass independent review on the current stage first, then stop and wait for explicit user approval before starting the next stage.\n\n3. Pragmatic Execution & Approval Gate:\n   - Execute clear routing immediately; ask 1\u20133 brief questions only on genuine ambiguity. Keep solutions minimal (YAGNI) and require deterministic build/typecheck/lint checks.\n   - Never trigger git commit/push, destructive commands, new dependencies, external sends, posts, ad spend changes, or job applications without explicit user approval.",
+      "avatarSeed": "12315ac6-4985-4a9c-9d5f-277e3ea90dac",
+      "avatarHue": 0,
+      "avatar": null,
+      "provider": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "low",
+      "notifications": true,
+      "skills": [
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/asin-and-competitor-research",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/audio-and-edit-timeline",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/better-interface",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/client-delivery-and-scope",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/code-and-security-review",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/community-engagement",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/competitor-and-spend-audit",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/content-repurposing",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/context-first-outreach",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/daily-progress-report",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/design-app-workflow",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/fba-inventory-and-reviews",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/figma-use",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/find-animation-opportunities",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/hook-and-copy-craft",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/hook-and-scriptwriting",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/icp-lead-qualification",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/inbox-and-notes-triage",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/job-hunt-onlinejobs",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/keyword-opportunity-map",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/listing-seo-and-keywords",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/mpor-progress-report",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/parallel-crew-dispatch",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/personal-day-planning",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/ppc-wasted-spend-audit",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/pragmatic-engineering",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/process-to-automation-spec",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/seo-content-and-briefs",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/sop-and-process-builder",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/sports-storyboarding",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/sports-technique-and-tactics",
+        "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/skills/stalled-thread-recovery"
+      ],
+      "files": "agents/agent-954fad2d-8bbc-440d-a9e3-06a610320124/workspace",
+      "routines": [],
+      "memories": [],
+      "preferences": {
+        "access": "full",
+        "computerUse": true,
+        "autoApprove": true
+      }
+    }
+  ],
+  "settings": {
+    "mcpServers": [],
+    "customProviders": [],
+    "customAgents": [],
+    "sidebarSections": [
+      {
+        "name": "Lite Crew",
+        "agentKeys": [
+          "agent-0a9364b4-18d7-4533-a8c2-95458d1ee393",
+          "agent-3c216d69-8dcf-4e16-bd16-0e02273a8afc",
+          "agent-9780310d-77e2-4fa4-9fa9-eba6989cd1d4",
+          "agent-0957353c-12bc-4715-a910-b9be60532591",
+          "agent-9a2a5b0e-0cb5-40ab-8688-fec53b0baea7",
+          "agent-d250b558-9537-42f8-9d97-63eb91490c2c",
+          "agent-2f7d2b78-7f66-405c-a4bd-280c11c1f05e",
+          "agent-a8cf95c1-2a38-41fd-bc16-889098a16a3c",
+          "agent-726f7a35-dd83-4c96-8d76-66899e9a205d",
+          "agent-91fcc510-bd4d-4905-bc48-374a1ec582ad",
+          "agent-cab89d59-a4fa-46b2-8d55-aec3b3ad33a0",
+          "agent-3866ff9c-042e-4ae3-8ba1-d0663f0146d2",
+          "agent-e30f4807-f0e7-4df6-a93a-486c20d7b756",
+          "agent-7d2d0cdb-4846-419b-a1d3-11e64e5b79c3",
+          "agent-954fad2d-8bbc-440d-a9e3-06a610320124"
+        ],
+        "channelKeys": []
+      }
+    ],
+    "routineFlows": [],
+    "cleared": {},
+    "workflows": []
+  },
+  "shared": "shared",
+  "signedIn": [],
+  "channels": [],
+  "exporter": "83af7988-ff9b-4873-ba1f-6efeaa5fdf9b"
+}
