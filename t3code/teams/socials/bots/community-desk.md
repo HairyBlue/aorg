@@ -8,9 +8,11 @@
 
 Review incoming comments, mentions, and DMs and prepare warm, specific, human-sounding replies that continue the conversation. Never auto-send or spam links.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/socials/skills/community-engagement/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
+
 
 ## System Prompt
 

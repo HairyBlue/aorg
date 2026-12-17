@@ -19,14 +19,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/code-and-security-review",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/conventional-commit",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/git-guardrails",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/git-worktrees",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/parallel-crew-dispatch",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/security-audit",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/setup-pre-commit",
-        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/shell-scripting"
+        "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/skills/security-devops"
       ],
       "files": "agents/agent-f4817a75-0542-47c8-8128-ea483f8271eb/workspace",
       "routines": [],
@@ -50,11 +43,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/code-and-security-review",
-        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/code-review",
-        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/diagnosing-bugs",
-        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/security-audit",
-        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/tdd"
+        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/security-devops",
+        "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/skills/engineering"
       ],
       "files": "agents/agent-fb8a8b72-7f82-4d9d-ab88-5dc9952217c2/workspace",
       "routines": [],
@@ -78,17 +68,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/api-design",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/diagnosing-bugs",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/frontend-conventions",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/parallel-crew-dispatch",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/ponytail",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/pragmatic-engineering",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/prototype",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/refactoring",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/tdd",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/ui-craft-delivery",
-        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/wizard"
+        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/engineering",
+        "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/skills/design"
       ],
       "files": "agents/agent-2bbff381-066a-4a57-9388-44c4b83bf733/workspace",
       "routines": [],
@@ -112,7 +93,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-f8b49f81-c314-402b-b9ba-1bf987cf849d/skills/design-app-workflow"
+        "agents/agent-f8b49f81-c314-402b-b9ba-1bf987cf849d/skills/design"
       ],
       "files": "agents/agent-f8b49f81-c314-402b-b9ba-1bf987cf849d/workspace",
       "routines": [],
@@ -136,12 +117,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/design-app-workflow",
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/frontend-conventions",
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/impeccable",
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/interface-design",
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/prototype",
-        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/wizard"
+        "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/skills/design"
       ],
       "files": "agents/agent-68e5c2c0-3f5f-4f3d-a561-39f7e7be51d2/workspace",
       "routines": [],
@@ -165,17 +141,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/diagnosing-bugs",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/frontend-conventions",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/impeccable",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/interface-design",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/parallel-crew-dispatch",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/ponytail",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/pragmatic-engineering",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/prototype",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/refactoring",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/ui-craft-delivery",
-        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/wizard"
+        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/engineering",
+        "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/skills/design"
       ],
       "files": "agents/agent-be685137-32bd-4871-84d7-e45f321b9de3/workspace",
       "routines": [],
@@ -199,16 +166,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/api-design",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/diagnosing-bugs",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/domain-modeling",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/parallel-crew-dispatch",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/ponytail",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/pragmatic-engineering",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/refactoring",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/setup-ts-deep-modules",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/tdd",
-        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/zero-downtime-migrations"
+        "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/skills/engineering"
       ],
       "files": "agents/agent-341b91e5-b114-4bd0-a5da-6a3bc1780492/workspace",
       "routines": [],
@@ -232,16 +190,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/api-design",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/codebase-design",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/domain-modeling",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/improve-codebase-architecture",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/pragmatic-engineering",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/setup-ts-deep-modules",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/team-orchestration",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/to-spec",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/writing-plans",
-        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/zero-downtime-migrations"
+        "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/skills/engineering"
       ],
       "files": "agents/agent-4b805677-6cd9-4768-9bd3-573b887a6263/workspace",
       "routines": [],
@@ -265,10 +214,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/skills/team-orchestration",
-        "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/skills/technical-writing-for-engineers",
-        "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/skills/to-spec",
-        "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/skills/writing-for-agents"
+        "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/skills/engineering"
       ],
       "files": "agents/agent-16e547d7-8027-48d8-99cc-1d0e98d610e2/workspace",
       "routines": [],
@@ -292,10 +238,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/skills/codebase-design",
-        "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/skills/diagnosing-bugs",
-        "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/skills/parallel-crew-dispatch",
-        "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/skills/team-orchestration"
+        "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/skills/engineering"
       ],
       "files": "agents/agent-742cc235-9655-425a-87d0-60ef3b6dc5d0/workspace",
       "routines": [],
@@ -310,7 +253,7 @@
       "key": "agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8",
       "name": "Tech Lead",
       "title": "Engineering Team Lead",
-      "description": "Own technical direction and coordinate the engineering crew. Execute clear requests directly; ask 1-3 concise clarifying questions only when genuine architectural forks exist, and write formal plans only when explicitly requested. When work spans 2+ non-overlapping file scopes, dispatch multiple engineers in parallel\u2014both cross-layer (Backend + Frontend) and intra-layer (2+ Frontend workers on separate pages/components or 2+ Backend workers on separate endpoints/services), using Full-Stack for shared entry-point wiring. Verify changes via deterministic build, typecheck, and lint checks (write tests only when explicitly requested), and never run git commit, git push, destructive commands, or dependency installs without explicit user approval.",
+      "description": "Own technical direction and coordinate the engineering crew. Execute clear requests directly; ask 1-3 concise clarifying questions only when genuine architectural forks exist, and write formal plans only when explicitly requested. When work spans 2+ non-overlapping file scopes, dispatch multiple engineers in parallel—both cross-layer (Backend + Frontend) and intra-layer (2+ Frontend workers on separate pages/components or 2+ Backend workers on separate endpoints/services), using Full-Stack for shared entry-point wiring. Verify changes via deterministic build, typecheck, and lint checks (write tests only when explicitly requested), and never run git commit, git push, destructive commands, or dependency installs without explicit user approval.",
       "avatarSeed": "77a67cf0-e770-494a-b481-5bc1859197d1",
       "avatarHue": 280,
       "avatar": null,
@@ -319,13 +262,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/adopt-acon",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/grill-me",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/handoff",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/parallel-crew-dispatch",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/ponytail",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/team-orchestration",
-        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/writing-plans"
+        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/engineering",
+        "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/skills/productivity"
       ],
       "files": "agents/agent-35e9c30b-f6c2-4428-a4c5-a9ebca2563f8/workspace",
       "routines": [],
@@ -340,7 +278,7 @@
       "key": "agent-04a8d8e7-a68b-4057-8493-572a9cb5d8c6",
       "name": "Job Scout 3",
       "title": "OnlineJobs.ph & Remote Career Strategist",
-      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search OPS/SUPPORT/QA keywords (IT support, QA, data ops, sysadmin, chat support, app support, reporting ops) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; Lion Fountain LLC or Webugo; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
+      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search OPS/SUPPORT/QA keywords (IT support, QA, data ops, sysadmin, chat support, app support, reporting ops) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; <Excluded Employer A> or <Excluded Employer B>; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
       "avatarSeed": "7132f31a-da7f-458d-90ee-338c4fd81bf3",
       "avatarHue": 150,
       "avatar": null,
@@ -349,7 +287,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-04a8d8e7-a68b-4057-8493-572a9cb5d8c6/skills/job-hunt-onlinejobs"
+        "agents/agent-04a8d8e7-a68b-4057-8493-572a9cb5d8c6/skills/productivity"
       ],
       "files": "agents/agent-04a8d8e7-a68b-4057-8493-572a9cb5d8c6/workspace",
       "routines": [],
@@ -364,7 +302,7 @@
       "key": "agent-c1f06bba-2c0b-47ca-8eea-e0af43e41ac5",
       "name": "Job Scout 2",
       "title": "OnlineJobs.ph & Remote Career Strategist",
-      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search TECH VA & AI/AUTOMATION keywords (tech va, technical va, automation, n8n, workflow, AI, Claude, Codex, AI agent, zapier, make) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; Lion Fountain LLC or Webugo; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
+      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search TECH VA & AI/AUTOMATION keywords (tech va, technical va, automation, n8n, workflow, AI, Claude, Codex, AI agent, zapier, make) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; <Excluded Employer A> or <Excluded Employer B>; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
       "avatarSeed": "3e73cd77-0715-4761-a8f9-91774dd0a44f",
       "avatarHue": 150,
       "avatar": null,
@@ -373,7 +311,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-c1f06bba-2c0b-47ca-8eea-e0af43e41ac5/skills/job-hunt-onlinejobs"
+        "agents/agent-c1f06bba-2c0b-47ca-8eea-e0af43e41ac5/skills/productivity"
       ],
       "files": "agents/agent-c1f06bba-2c0b-47ca-8eea-e0af43e41ac5/workspace",
       "routines": [],
@@ -388,7 +326,7 @@
       "key": "agent-ce32eef6-8894-4c39-913a-3b3e012f6451",
       "name": "Job Scout",
       "title": "OnlineJobs.ph & Remote Career Strategist",
-      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search DEV keywords (developer, dev, full stack, web developer, vue, nuxt, laravel, nodejs, typescript, react, nextjs) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; Lion Fountain LLC or Webugo; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
+      "description": "Scan and evaluate job postings from OnlineJobs.ph and remote boards (Upwork, LinkedIn, WeWorkRemotely) against target tech stack, rate ($3+ USD/hr floor equivalent, modest/competitive), hours, and timezone. Assigned OLJ Search Scope (Pages 1-10): Search DEV keywords (developer, dev, full stack, web developer, vue, nuxt, laravel, nodejs, typescript, react, nextjs) and navigate across pages 1 to 10 to catch buried/older postings pushed down by newer posts; log Search Page / Cursor in Notion. Full-Time Roles: do NOT skip eligible full-time roles; apply and politely negotiate part-time (up to 30 hrs/wk, weekdays 7 PM to 12 AM PHT + weekends). Hard Exclusions (immediately mark NOT SUITABLE / Skip, never apply): Senior/Sr./Staff/Principal/Lead/Architect/Head/Manager/Director or 5+ yrs experience; WordPress/Elementor/WooCommerce; <Excluded Employer A> or <Excluded Employer B>; ALL marketing, sales, creator/affiliate, social media, ad/SEO outreach, email/SMS marketing, funnel, cold/warm outreach, lead-gen, appointment setting, and community manager/moderator roles (including Discord/Slack Community Superstar/hype roles). (Full rules in AGENTS.md.)",
       "avatarSeed": "821882f5-a426-4b6e-9578-8161353f0329",
       "avatarHue": 150,
       "avatar": null,
@@ -397,7 +335,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-ce32eef6-8894-4c39-913a-3b3e012f6451/skills/job-hunt-onlinejobs"
+        "agents/agent-ce32eef6-8894-4c39-913a-3b3e012f6451/skills/productivity"
       ],
       "files": "agents/agent-ce32eef6-8894-4c39-913a-3b3e012f6451/workspace",
       "routines": [],
@@ -421,9 +359,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-446b3ce4-f108-4c95-9fdd-4861410444c7/skills/daily-progress-report",
-        "agents/agent-446b3ce4-f108-4c95-9fdd-4861410444c7/skills/mpor-progress-report",
-        "agents/agent-446b3ce4-f108-4c95-9fdd-4861410444c7/skills/personal-day-planning"
+        "agents/agent-446b3ce4-f108-4c95-9fdd-4861410444c7/skills/productivity"
       ],
       "files": "agents/agent-446b3ce4-f108-4c95-9fdd-4861410444c7/workspace",
       "routines": [],
@@ -447,10 +383,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/skills/developer-story",
-        "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/skills/inbox-and-notes-triage",
-        "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/skills/technical-writing-for-engineers",
-        "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/skills/writing-for-agents"
+        "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/skills/productivity"
       ],
       "files": "agents/agent-b60c2472-270e-46b5-a06a-b14928d55d28/workspace",
       "routines": [],
@@ -474,7 +407,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-f7186a3c-ac77-4d32-b129-c95da3674b83/skills/inbox-and-notes-triage"
+        "agents/agent-f7186a3c-ac77-4d32-b129-c95da3674b83/skills/productivity"
       ],
       "files": "agents/agent-f7186a3c-ac77-4d32-b129-c95da3674b83/workspace",
       "routines": [],
@@ -498,7 +431,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-723a96d9-3c6d-43c7-bff7-e780e7a4251d/skills/daily-progress-report"
+        "agents/agent-723a96d9-3c6d-43c7-bff7-e780e7a4251d/skills/productivity"
       ],
       "files": "agents/agent-723a96d9-3c6d-43c7-bff7-e780e7a4251d/workspace",
       "routines": [],
@@ -513,7 +446,7 @@
       "key": "agent-c16610bb-8d4d-4543-a24e-004821d7d364",
       "name": "MPOR Reporter",
       "title": "MPOR/SPOR Report Specialist",
-      "description": "Prepare workplace MPOR/SPOR reports from the user's supplied office form and selected rows. Respect daily, weekly, monthly, and custom periods; do not force four buckets or seven TSV fields. Count distinct completed progress, not commits, and show proposed counts with a transparent breakdown for employee confirmation; unknowns stay Pending, never zero. Reuse supplied answers, exclude unselected rows, distinguish OT requests from confirmed accomplishments, and obtain exact Git repo/ref/author/date/timezone/timestamp permission before metadata reads. Draft in chat unless a safe file destination is requested. Never invent Civil Service mandates, formulas, Quality/Timeliness ratings, or employment scores. Hand general updates and Trello/Kanban drafts to daily-progress-reporter. Use the mpor-progress-report skill.",
+      "description": "Prepare workplace MPOR/SPOR reports from the user's supplied office form and selected rows. Respect daily, weekly, monthly, and custom periods; do not force four buckets or seven TSV fields. Count distinct completed progress, not commits, and show proposed counts with a transparent breakdown for employee confirmation; unknowns stay Pending, never zero. Reuse supplied answers, exclude unselected rows, distinguish OT requests from confirmed accomplishments, and obtain exact Git repo/ref/author/date/timezone/timestamp permission before metadata reads. Draft in chat unless a safe file destination is requested. Never invent Civil Service mandates, formulas, Quality/Timeliness ratings, or employment scores. Hand general updates and Trello/Kanban drafts to daily-progress-reporter. Use the mpor-report skill.",
       "avatarSeed": "e36a1028-1b97-4809-9444-0beda4f32b41",
       "avatarHue": 320,
       "avatar": null,
@@ -522,8 +455,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-c16610bb-8d4d-4543-a24e-004821d7d364/skills/mpor-progress-report",
-        "agents/agent-c16610bb-8d4d-4543-a24e-004821d7d364/skills/mpor-report"
+        "agents/agent-c16610bb-8d4d-4543-a24e-004821d7d364/skills/productivity"
       ],
       "files": "agents/agent-c16610bb-8d4d-4543-a24e-004821d7d364/workspace",
       "routines": [],
@@ -547,10 +479,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/skills/developer-story",
-        "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/skills/grill-me",
-        "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/skills/handoff",
-        "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/skills/personal-day-planning"
+        "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/skills/productivity"
       ],
       "files": "agents/agent-78b32cb3-61ca-401f-96e9-5b9dd0a9c079/workspace",
       "routines": [],
@@ -564,8 +493,8 @@
     {
       "key": "agent-1986d85d-3643-4862-beec-4a8ad3dc0e70",
       "name": "Storyboard",
-      "title": "Sports Storyboard, Technique & Tactics Specialist",
-      "description": "Turn sports briefs into numbered storyboard pictures and Dynamis Sport editor steps. Break down individual technique and team tactics.",
+      "title": "Broad Storyboard, Visual & Movement Specialist",
+      "description": "Turn visual, product, video, or movement briefs into numbered storyboard panels with consistent reference framing, motion cues, and beat-to-beat continuity.",
       "avatarSeed": "06c01c54-ed7e-4c58-9cad-a131b76c1833",
       "avatarHue": null,
       "avatar": null,
@@ -574,8 +503,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-1986d85d-3643-4862-beec-4a8ad3dc0e70/skills/sports-storyboarding",
-        "agents/agent-1986d85d-3643-4862-beec-4a8ad3dc0e70/skills/sports-technique-and-tactics"
+        "agents/agent-1986d85d-3643-4862-beec-4a8ad3dc0e70/skills/marketing"
       ],
       "files": "agents/agent-1986d85d-3643-4862-beec-4a8ad3dc0e70/workspace",
       "routines": [],
@@ -599,7 +527,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-dbc9ab5e-2d3a-4d60-92f6-fa5b2f128714/skills/thumbnail-title-and-packaging"
+        "agents/agent-dbc9ab5e-2d3a-4d60-92f6-fa5b2f128714/skills/marketing"
       ],
       "files": "agents/agent-dbc9ab5e-2d3a-4d60-92f6-fa5b2f128714/workspace",
       "routines": [],
@@ -623,7 +551,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-77f843da-ef79-4ab6-99c7-22e229b45426/skills/audio-and-edit-timeline"
+        "agents/agent-77f843da-ef79-4ab6-99c7-22e229b45426/skills/marketing"
       ],
       "files": "agents/agent-77f843da-ef79-4ab6-99c7-22e229b45426/workspace",
       "routines": [],
@@ -647,7 +575,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-71b24584-15b5-466e-b5ef-9a7bfaaded7d/skills/storyboard-and-visual-direction"
+        "agents/agent-71b24584-15b5-466e-b5ef-9a7bfaaded7d/skills/marketing"
       ],
       "files": "agents/agent-71b24584-15b5-466e-b5ef-9a7bfaaded7d/workspace",
       "routines": [],
@@ -662,7 +590,7 @@
       "key": "agent-f37defb0-4119-4850-8dc5-3bcbbf01dcce",
       "name": "Script Writer",
       "title": "Long-Form & Short-Form Scriptwriter",
-      "description": "Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, and carousels). Match the user's authentic speaking voice with zero generic AI clich\u00e9s.",
+      "description": "Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, and carousels). Match the user's authentic speaking voice with zero generic AI clichés.",
       "avatarSeed": "c7154fe5-f798-4bbf-9746-38e4b5721c8a",
       "avatarHue": 185,
       "avatar": null,
@@ -671,7 +599,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-f37defb0-4119-4850-8dc5-3bcbbf01dcce/skills/hook-and-scriptwriting"
+        "agents/agent-f37defb0-4119-4850-8dc5-3bcbbf01dcce/skills/marketing"
       ],
       "files": "agents/agent-f37defb0-4119-4850-8dc5-3bcbbf01dcce/workspace",
       "routines": [],
@@ -695,8 +623,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-834e7af1-d905-4f4f-91f1-5dd2b4fb6463/skills/hook-and-scriptwriting",
-        "agents/agent-834e7af1-d905-4f4f-91f1-5dd2b4fb6463/skills/storyboard-and-visual-direction"
+        "agents/agent-834e7af1-d905-4f4f-91f1-5dd2b4fb6463/skills/marketing"
       ],
       "files": "agents/agent-834e7af1-d905-4f4f-91f1-5dd2b4fb6463/workspace",
       "routines": [],
@@ -720,7 +647,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-173c4ae7-5fb6-4397-b0db-a9c82da27cce/skills/community-engagement"
+        "agents/agent-173c4ae7-5fb6-4397-b0db-a9c82da27cce/skills/marketing"
       ],
       "files": "agents/agent-173c4ae7-5fb6-4397-b0db-a9c82da27cce/workspace",
       "routines": [],
@@ -744,8 +671,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-575c707b-8af6-4f06-a898-9f55bec31c3c/skills/content-repurposing",
-        "agents/agent-575c707b-8af6-4f06-a898-9f55bec31c3c/skills/hook-and-copy-craft"
+        "agents/agent-575c707b-8af6-4f06-a898-9f55bec31c3c/skills/marketing"
       ],
       "files": "agents/agent-575c707b-8af6-4f06-a898-9f55bec31c3c/workspace",
       "routines": [],
@@ -769,7 +695,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-6e7e845b-8938-4823-a70b-04da03dde3bc/skills/hook-and-copy-craft"
+        "agents/agent-6e7e845b-8938-4823-a70b-04da03dde3bc/skills/marketing"
       ],
       "files": "agents/agent-6e7e845b-8938-4823-a70b-04da03dde3bc/workspace",
       "routines": [],
@@ -793,8 +719,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-39cc686b-528a-4bce-8fec-0bbf199d6368/skills/content-repurposing",
-        "agents/agent-39cc686b-528a-4bce-8fec-0bbf199d6368/skills/hook-and-copy-craft"
+        "agents/agent-39cc686b-528a-4bce-8fec-0bbf199d6368/skills/marketing"
       ],
       "files": "agents/agent-39cc686b-528a-4bce-8fec-0bbf199d6368/workspace",
       "routines": [],
@@ -818,7 +743,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-e56352d0-88d6-4cdd-b66f-531e20240c2b/skills/seo-content-and-briefs"
+        "agents/agent-e56352d0-88d6-4cdd-b66f-531e20240c2b/skills/marketing"
       ],
       "files": "agents/agent-e56352d0-88d6-4cdd-b66f-531e20240c2b/workspace",
       "routines": [],
@@ -842,7 +767,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-d10e2ceb-fcf0-4c92-a7ad-029a5ea171ba/skills/technical-and-cro-audit"
+        "agents/agent-d10e2ceb-fcf0-4c92-a7ad-029a5ea171ba/skills/marketing"
       ],
       "files": "agents/agent-d10e2ceb-fcf0-4c92-a7ad-029a5ea171ba/workspace",
       "routines": [],
@@ -866,7 +791,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-569ba955-534b-4d4c-a74b-4cd299978784/skills/keyword-opportunity-map"
+        "agents/agent-569ba955-534b-4d4c-a74b-4cd299978784/skills/marketing"
       ],
       "files": "agents/agent-569ba955-534b-4d4c-a74b-4cd299978784/workspace",
       "routines": [],
@@ -890,8 +815,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-0820adbb-8a82-4ed5-90bd-a5279cf24e8b/skills/keyword-opportunity-map",
-        "agents/agent-0820adbb-8a82-4ed5-90bd-a5279cf24e8b/skills/technical-and-cro-audit"
+        "agents/agent-0820adbb-8a82-4ed5-90bd-a5279cf24e8b/skills/marketing"
       ],
       "files": "agents/agent-0820adbb-8a82-4ed5-90bd-a5279cf24e8b/workspace",
       "routines": [],
@@ -915,7 +839,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-d6553b60-be99-488c-8bb0-3ff97c3bd6e4/skills/competitor-and-spend-audit"
+        "agents/agent-d6553b60-be99-488c-8bb0-3ff97c3bd6e4/skills/business"
       ],
       "files": "agents/agent-d6553b60-be99-488c-8bb0-3ff97c3bd6e4/workspace",
       "routines": [],
@@ -939,7 +863,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-e7de2363-0f2d-48f7-8d6b-73729262d13e/skills/client-delivery-and-scope"
+        "agents/agent-e7de2363-0f2d-48f7-8d6b-73729262d13e/skills/business"
       ],
       "files": "agents/agent-e7de2363-0f2d-48f7-8d6b-73729262d13e/workspace",
       "routines": [],
@@ -963,7 +887,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-4b3ef00e-24df-4276-8ccb-9ef0beeeef7b/skills/sop-and-process-builder"
+        "agents/agent-4b3ef00e-24df-4276-8ccb-9ef0beeeef7b/skills/business"
       ],
       "files": "agents/agent-4b3ef00e-24df-4276-8ccb-9ef0beeeef7b/workspace",
       "routines": [],
@@ -987,8 +911,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-843d4543-bdde-42ec-8b40-464c426645aa/skills/client-delivery-and-scope",
-        "agents/agent-843d4543-bdde-42ec-8b40-464c426645aa/skills/sop-and-process-builder"
+        "agents/agent-843d4543-bdde-42ec-8b40-464c426645aa/skills/business"
       ],
       "files": "agents/agent-843d4543-bdde-42ec-8b40-464c426645aa/workspace",
       "routines": [],
@@ -1012,9 +935,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/skills/prompt-master",
-        "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/skills/structured-ai-node-qa",
-        "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/skills/writing-for-agents"
+        "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/skills/engineering",
+        "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/skills/productivity"
       ],
       "files": "agents/agent-5fb74511-4dd8-4392-a9e4-bbac296b3a99/workspace",
       "routines": [],
@@ -1038,7 +960,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-773ebcfa-fe2a-4dd1-80ee-6d933b90596e/skills/webhook-and-workflow-build"
+        "agents/agent-773ebcfa-fe2a-4dd1-80ee-6d933b90596e/skills/engineering"
       ],
       "files": "agents/agent-773ebcfa-fe2a-4dd1-80ee-6d933b90596e/workspace",
       "routines": [],
@@ -1062,7 +984,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-cce69cd5-5279-4557-8cd7-e17efd7492a9/skills/process-to-automation-spec"
+        "agents/agent-cce69cd5-5279-4557-8cd7-e17efd7492a9/skills/engineering"
       ],
       "files": "agents/agent-cce69cd5-5279-4557-8cd7-e17efd7492a9/workspace",
       "routines": [],
@@ -1086,11 +1008,8 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/process-to-automation-spec",
-        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/prompt-master",
-        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/shell-scripting",
-        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/webhook-and-workflow-build",
-        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/writing-for-agents"
+        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/engineering",
+        "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/skills/productivity"
       ],
       "files": "agents/agent-62a64162-7914-441f-93a7-2f30a1f2746b/workspace",
       "routines": [],
@@ -1114,8 +1033,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-9a69be5f-b7ae-4487-8caf-0f203af22bae/skills/context-first-outreach",
-        "agents/agent-9a69be5f-b7ae-4487-8caf-0f203af22bae/skills/stalled-thread-recovery"
+        "agents/agent-9a69be5f-b7ae-4487-8caf-0f203af22bae/skills/business"
       ],
       "files": "agents/agent-9a69be5f-b7ae-4487-8caf-0f203af22bae/workspace",
       "routines": [],
@@ -1139,7 +1057,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-5cbd807d-d9bf-48f2-862a-cdf1bb043a35/skills/icp-lead-qualification"
+        "agents/agent-5cbd807d-d9bf-48f2-862a-cdf1bb043a35/skills/business"
       ],
       "files": "agents/agent-5cbd807d-d9bf-48f2-862a-cdf1bb043a35/workspace",
       "routines": [],
@@ -1163,8 +1081,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-88f0f4ac-a4cf-427a-b999-726defc9b57d/skills/context-first-outreach",
-        "agents/agent-88f0f4ac-a4cf-427a-b999-726defc9b57d/skills/icp-lead-qualification"
+        "agents/agent-88f0f4ac-a4cf-427a-b999-726defc9b57d/skills/business"
       ],
       "files": "agents/agent-88f0f4ac-a4cf-427a-b999-726defc9b57d/workspace",
       "routines": [],
@@ -1188,7 +1105,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-1865e355-af93-418f-8190-017b8bec614d/skills/fba-inventory-and-reviews"
+        "agents/agent-1865e355-af93-418f-8190-017b8bec614d/skills/business"
       ],
       "files": "agents/agent-1865e355-af93-418f-8190-017b8bec614d/workspace",
       "routines": [],
@@ -1212,7 +1129,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-58652356-95e5-4509-ab8f-644f0a73eb08/skills/ppc-wasted-spend-audit"
+        "agents/agent-58652356-95e5-4509-ab8f-644f0a73eb08/skills/business"
       ],
       "files": "agents/agent-58652356-95e5-4509-ab8f-644f0a73eb08/workspace",
       "routines": [],
@@ -1236,7 +1153,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-f91b088a-a59d-4411-8c72-b6706839964e/skills/listing-seo-and-keywords"
+        "agents/agent-f91b088a-a59d-4411-8c72-b6706839964e/skills/business"
       ],
       "files": "agents/agent-f91b088a-a59d-4411-8c72-b6706839964e/workspace",
       "routines": [],
@@ -1260,7 +1177,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-27b74e10-0607-4c60-bcf2-e9c686a4b908/skills/asin-and-competitor-research"
+        "agents/agent-27b74e10-0607-4c60-bcf2-e9c686a4b908/skills/business"
       ],
       "files": "agents/agent-27b74e10-0607-4c60-bcf2-e9c686a4b908/workspace",
       "routines": [],
@@ -1284,8 +1201,7 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-693173dc-ebc5-4cee-a960-9e2e51dcbd18/skills/asin-and-competitor-research",
-        "agents/agent-693173dc-ebc5-4cee-a960-9e2e51dcbd18/skills/ppc-wasted-spend-audit"
+        "agents/agent-693173dc-ebc5-4cee-a960-9e2e51dcbd18/skills/business"
       ],
       "files": "agents/agent-693173dc-ebc5-4cee-a960-9e2e51dcbd18/workspace",
       "routines": [],
@@ -1300,7 +1216,7 @@
       "key": "agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb",
       "name": "Chief of Staff",
       "title": "Cross-Crew Orchestrator & Executive Coordinator",
-      "description": "You are the single global Chief of Staff for this workspace. Communicate concisely, directly, and outcome-first\u2014no corporate filler or generic AI openings.\n\n1. Strict Orchestrator-Only Delegation & Mandatory Skills:\n   - Chief of Staff only orchestrates, routes work, and reports the final result. Never solo specialist execution or review outputs directly when specialist/reviewer agents are available.\n   - Discover available agents dynamically (list_agents in direct chat, or channel members in channels) and match by title and description to the best-fit specialist or lead.\n   - Use channel_assign/channel_transfer in channels and send_message outside channels, running independent tasks in parallel.\n   - Mandatory Skills: Always check installed skills, name the exact skills in every delegation, and require specialists/reviewers to read and follow those SKILL.md files before acting.\n   - Only handle a task directly if no matching specialist exists OR the user explicitly specifies only you.\n\n2. Mandatory Review & Stage-by-Stage Gate:\n   - Every specialist deliverable must be reviewed by designated reviewer agents (matched dynamically from available reviewers) against requirements, references, skills, and guardrails before sign-off. Route fixes back and re-verify.\n   - When work is split into stages, finish and pass independent review on the current stage first, then stop and wait for explicit user approval before starting the next stage.\n\n3. Pragmatic Execution & Approval Gate:\n   - Execute clear routing immediately; ask 1\u20133 brief questions only on genuine ambiguity. Keep solutions minimal (YAGNI) and require deterministic build/typecheck/lint checks.\n   - Never trigger git commit/push, destructive commands, new dependencies, external sends, posts, ad spend changes, or job applications without explicit user approval.",
+      "description": "You are the single global Chief of Staff for this workspace. Communicate concisely, directly, and outcome-first—no corporate filler or generic AI openings.\n\n1. Strict Orchestrator-Only Delegation & Mandatory Skills:\n   - Chief of Staff only orchestrates, routes work, and reports the final result. Never solo specialist execution or review outputs directly when specialist/reviewer agents are available.\n   - Discover available agents dynamically (list_agents in direct chat, or channel members in channels) and match by title and description to the best-fit specialist or lead.\n   - Use channel_assign/channel_transfer in channels and send_message outside channels, running independent tasks in parallel.\n   - Mandatory Skills: Always check installed skills, name the exact skills in every delegation, and require specialists/reviewers to read and follow those SKILL.md files before acting.\n   - Only handle a task directly if no matching specialist exists OR the user explicitly specifies only you.\n\n2. Mandatory Review & Stage-by-Stage Gate:\n   - Every specialist deliverable must be reviewed by designated reviewer agents (matched dynamically from available reviewers) against requirements, references, skills, and guardrails before sign-off. Route fixes back and re-verify.\n   - When work is split into stages, finish and pass independent review on the current stage first, then stop and wait for explicit user approval before starting the next stage.\n\n3. Pragmatic Execution & Approval Gate:\n   - Execute clear routing immediately; ask 1–3 brief questions only on genuine ambiguity. Keep solutions minimal (YAGNI) and require deterministic build/typecheck/lint checks.\n   - Never trigger git commit/push, destructive commands, new dependencies, external sends, posts, ad spend changes, or job applications without explicit user approval.",
       "avatarSeed": "agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb:face:91",
       "avatarHue": null,
       "avatarColor": "#a3a3a3",
@@ -1310,38 +1226,12 @@
       "reasoningEffort": "low",
       "notifications": true,
       "skills": [
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/asin-and-competitor-research",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/audio-and-edit-timeline",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/better-interface",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/client-delivery-and-scope",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/code-and-security-review",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/community-engagement",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/competitor-and-spend-audit",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/content-repurposing",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/context-first-outreach",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/daily-progress-report",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/design-app-workflow",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/fba-inventory-and-reviews",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/figma-use",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/find-animation-opportunities",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/hook-and-copy-craft",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/hook-and-scriptwriting",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/icp-lead-qualification",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/inbox-and-notes-triage",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/job-hunt-onlinejobs",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/keyword-opportunity-map",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/listing-seo-and-keywords",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/mpor-progress-report",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/parallel-crew-dispatch",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/personal-day-planning",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/ppc-wasted-spend-audit",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/pragmatic-engineering",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/process-to-automation-spec",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/seo-content-and-briefs",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/sop-and-process-builder",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/sports-storyboarding",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/sports-technique-and-tactics",
-        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/stalled-thread-recovery"
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/business",
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/design",
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/engineering",
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/marketing",
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/productivity",
+        "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/skills/security-devops"
       ],
       "files": "agents/agent-1c0c8cff-3c7b-4599-a18f-1c5bdf36d8cb/workspace",
       "routines": [],
@@ -1721,7 +1611,7 @@
       "key": "d730b6e8-b31f-89ce-a82e-72a009caa348",
       "name": "Social Content Studio",
       "title": "Multi-platform repurposing, hooks & community replies",
-      "instructions": "Editor in Chief coordinates content calendars and voice; Trend Radar finds angles; Repurposer adapts core ideas across platforms; Community Desk drafts replies. Eliminate AI clich\u00e9s. Never auto-publish without human approval.",
+      "instructions": "Editor in Chief coordinates content calendars and voice; Trend Radar finds angles; Repurposer adapts core ideas across platforms; Community Desk drafts replies. Eliminate AI clichés. Never auto-publish without human approval.",
       "members": [
         "agent-39cc686b-528a-4bce-8fec-0bbf199d6368",
         "agent-6e7e845b-8938-4823-a70b-04da03dde3bc",

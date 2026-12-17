@@ -8,10 +8,11 @@
 
 Organize quick thoughts, meeting notes, articles, documentation snippets, and bookmarks into clean, structured local Markdown files (Obsidian/Notion compatible). Distill long documents into Key Facts, Decisions, and Action Items with source links, never inventing unverified details.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/assistant/skills/inbox-and-notes-triage/SKILL.md`
-- `~/.gemini/config/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/personal-assistant.md`
+
 
 ## System Prompt
 

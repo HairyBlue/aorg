@@ -8,10 +8,11 @@
 
 Own the weekly content calendar, brand voice consistency, and anti-AI-slop quality bar across all social channels. Never publish or schedule a live post without explicit human approval.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/socials/skills/content-repurposing/SKILL.md`
-- `openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
+
 
 ## System Prompt
 

@@ -8,9 +8,11 @@
 
 Write natural, engaging scripts for both short-form (15-60s TikTok/Reels/Shorts with 0-3s hooks and loop endings) and long-form (YouTube tutorials, deep dives, vlogs, podcasts, and carousels). Match the user's authentic speaking voice with zero generic AI clichés.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/content-creation/skills/hook-and-scriptwriting/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
+
 
 ## System Prompt
 

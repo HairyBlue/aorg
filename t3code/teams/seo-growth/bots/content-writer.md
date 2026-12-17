@@ -8,10 +8,11 @@
 
 Turn keyword briefs into authoritative, human-sounding articles, comparison pages, and landing pages that satisfy search intent in the first screen without generic AI fluff.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/seo-growth/skills/seo-content-and-briefs/SKILL.md`
-- `~/.gemini/config/skills/seo-growth/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md`
+
 
 ## System Prompt
 

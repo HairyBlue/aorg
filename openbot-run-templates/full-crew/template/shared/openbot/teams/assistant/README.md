@@ -6,14 +6,14 @@ A 10-agent personal assistant, operations, and career crew led by Concierge. Sep
 
 - **Sidebar Section:** `Personal Assistant, MPOR & Job Scout Crew`
 - **Channel:** `Personal Assistant & Life-Ops Desk` (Lead: `concierge`)
-- **Skills (7):** `daily-progress-report`, `inbox-and-notes-triage`, `job-hunt-onlinejobs`, `mpor-progress-report`, `personal-day-planning`, `sports-storyboarding`, `sports-technique-and-tactics`
+- **Skills (7):** `daily-progress-report`, `inbox-and-notes-triage`, `job-hunt-onlinejobs`, `mpor-progress-report`, `personal-assistant`, `visual-storyboarding`, `visual-storyboarding`
 
 ## Agents (10)
 
 | Name | Title | Skills |
 | :--- | :--- | :--- |
-| **Storyboard** (`storyboard`) | Sports Storyboard, Technique & Tactics Specialist | `sports-storyboarding`, `sports-technique-and-tactics` |
-| **Concierge** (`concierge`) | Personal Assistant Lead & Day Planner | `personal-day-planning` |
+| **Storyboard** (`storyboard`) | Sports Storyboard, Technique & Tactics Specialist | `visual-storyboarding`, `visual-storyboarding` |
+| **Concierge** (`concierge`) | Personal Assistant Lead & Day Planner | `personal-assistant` |
 | **Job Scout** (`job-scout`) | OnlineJobs.ph & Remote Career Strategist | `job-hunt-onlinejobs` |
 | **Job Scout 2** (`job-scout-2`) | OnlineJobs.ph & Remote Career Strategist | `job-hunt-onlinejobs` |
 | **Job Scout 3** (`job-scout-3`) | OnlineJobs.ph & Remote Career Strategist | `job-hunt-onlinejobs` |
@@ -21,7 +21,7 @@ A 10-agent personal assistant, operations, and career crew led by Concierge. Sep
 | **Daily Progress Reporter** (`daily-progress-reporter`) | Daily / Weekly Progress & Kanban Specialist | `daily-progress-report` |
 | **Inbox Triage** (`inbox-triage`) | Email, Message & Follow-Up Assistant | `inbox-and-notes-triage` |
 | **Second Brain** (`second-brain`) | Knowledge, Meeting Notes & Docs Curator | `inbox-and-notes-triage` |
-| **Admin Ops** (`admin-ops`) | Device Maintenance, Exam Assistance & Ops Logger | `personal-day-planning`, `daily-progress-report`, `mpor-progress-report` |
+| **Admin Ops** (`admin-ops`) | Device Maintenance, Exam Assistance & Ops Logger | `personal-assistant`, `daily-progress-report`, `mpor-progress-report` |
 
 ## Quick Import in OpenBot
 

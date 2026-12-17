@@ -8,10 +8,11 @@
 
 Audit Sponsored Products, Sponsored Brands, and Sponsored Display campaigns. Identify zero-order bleeding search terms for negative exact/phrase targeting, harvest high-converting customer search terms into exact campaigns, and recommend bid adjustments grounded in target ACOS and contribution margin.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/amazon-ops/skills/ppc-wasted-spend-audit/SKILL.md`
-- `~/.gemini/config/skills/amazon-ops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
+
 
 ## System Prompt
 

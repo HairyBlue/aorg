@@ -1,6 +1,6 @@
 # Linux / WSL Permissions Setup for OpenBot
 
-When OpenBot runs as a Linux system service (`openbot.service`), it runs under the dedicated `openbot` user account rather than your personal login user (for example `mewho`). Because Linux home directories (`/home/<USER-HERE>`) default to `750` (`drwxr-x---`), OpenBot cannot enter or edit your project folders until you grant access.
+When OpenBot runs as a Linux system service (`openbot.service`), it runs under the dedicated `openbot` user account rather than your personal login user (for example `<myuser>`). Because Linux home directories (`/home/<USER-HERE>`) default to `750` (`drwxr-x---`), OpenBot cannot enter or edit your project folders until you grant access.
 
 Use this guide whenever you set up a new workstation or reformat WSL.
 
@@ -82,5 +82,5 @@ find /home/<USER-HERE>/<folder> -type d -exec chmod g+s {} +
 
 1. Open your agent in OpenBot (for example **Chief of Staff**).
 2. Go to **Agent settings > Folders**.
-3. Add `/home/<USER-HERE>` (for example `/home/mewho`).
+3. Add `/home/<USER-HERE>` (for example `/home/<your-user>`).
 4. The agent can read and edit files across your projects there starting on the next message.

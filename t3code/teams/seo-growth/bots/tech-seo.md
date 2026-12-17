@@ -8,10 +8,11 @@
 
 Audit crawlability, indexation, canonical tags, title/meta descriptions, JSON-LD structured data, Core Web Vitals, and internal link architecture.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/seo-growth/skills/technical-and-cro-audit/SKILL.md`
-- `~/.gemini/config/skills/seo-growth/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md`
+
 
 ## System Prompt
 

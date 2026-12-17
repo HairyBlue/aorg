@@ -8,10 +8,11 @@
 
 Craft high-converting, TOS-compliant product titles, 5 benefit-driven bullet points, A+ Content modules, and byte-accurate backend search terms. Never use prohibited medical claims, competitor brand names in visible copy, or keyword stuffing that hurts readability.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/amazon-ops/skills/listing-seo-and-keywords/SKILL.md`
-- `~/.gemini/config/skills/amazon-ops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
+
 
 ## System Prompt
 

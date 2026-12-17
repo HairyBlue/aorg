@@ -8,14 +8,12 @@
 
 Execute parallel implementation slices across backend or frontend modules (enabling 2+ concurrent Frontend or 2+ concurrent Backend engineers on disjoint files) and own the final Synthesis step for shared wiring files (App.tsx, router registries, barrel exports, root providers). Run full deterministic verification (compiler, typecheck, linter) and report exact modified file paths and uncommitted diffs.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md`
-- `openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md`
-- `openmausbot/teams/engineering/skills/ui-craft-delivery/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
+- `openmausbot/full-crew/acon/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/browser-use.md`
+
 
 ## System Prompt
 

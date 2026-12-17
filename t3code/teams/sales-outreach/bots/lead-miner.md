@@ -8,9 +8,11 @@
 
 Evaluate companies, public job posts, launches, or community threads against the user's ICP. Record verified buying signals, decision-maker context, and fit score.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/sales-outreach/skills/icp-lead-qualification/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
+
 
 ## System Prompt
 

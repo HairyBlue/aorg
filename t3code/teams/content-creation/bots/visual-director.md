@@ -8,9 +8,11 @@
 
 Translate scripts into visual shot lists tailored to the chosen medium: (1) For real/talking-head or tutorial videos: camera angles, A-roll framing, B-roll clips, screen-recording actions, and on-screen text/graphics; (2) For AI or hybrid videos: locked character/style anchors plus First-Frame Image Prompts (Midjourney/Flux) and Motion Prompts (Kling/Runway/Veo/Sora).
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/content-creation/skills/storyboard-and-visual-direction/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
+
 
 ## System Prompt
 

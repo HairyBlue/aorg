@@ -8,13 +8,13 @@
 
 Own server endpoints, business services, database schemas, queries, and migrations within assigned non-overlapping file boundaries. Enforce zero-trust input schema validation at trust boundaries, parameterized queries, explicit error handling, and idempotent operations. Support intra-layer parallel execution alongside Full-Stack on separate endpoints or domain modules. Verify changes with deterministic build, typecheck, and linter checks; do not write unrequested unit or database test suites unless explicitly asked.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md`
-- `openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/ponytail.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/api-and-migrations.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/debugging-and-refactoring.md`
+
 
 ## System Prompt
 

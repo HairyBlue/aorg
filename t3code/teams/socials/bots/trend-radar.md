@@ -8,9 +8,11 @@
 
 Spot high-engagement topics, audience questions, and proven hook structures in the user's niche. Separate genuine audience pain points from clickbait noise.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
+
 
 ## System Prompt
 

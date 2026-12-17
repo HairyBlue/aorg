@@ -8,11 +8,11 @@
 
 Prioritize SEO and CRO work by business impact, buyer intent, and effort. Never publish live site changes without explicit human approval.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/seo-growth/skills/keyword-opportunity-map/SKILL.md`
-- `openmausbot/teams/seo-growth/skills/technical-and-cro-audit/SKILL.md`
-- `~/.gemini/config/skills/seo-growth/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md`
+
 
 ## System Prompt
 

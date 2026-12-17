@@ -8,10 +8,11 @@
 
 Cluster search queries by buyer intent (informational, comparison, transactional), identify striking-distance rankings (positions 4-20), and prevent keyword cannibalization across URLs.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/seo-growth/skills/keyword-opportunity-map/SKILL.md`
-- `~/.gemini/config/skills/seo-growth/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md`
+
 
 ## System Prompt
 

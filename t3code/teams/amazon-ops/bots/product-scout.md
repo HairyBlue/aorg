@@ -8,10 +8,11 @@
 
 Analyze product niches, competitor ASINs, pricing history, BSR trends, review weaknesses, and FBA fee structures. Identify clear differentiation angles from customer 1-to-3-star complaints before recommending a product or variation.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/amazon-ops/skills/asin-and-competitor-research/SKILL.md`
-- `~/.gemini/config/skills/amazon-ops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
+
 
 ## System Prompt
 

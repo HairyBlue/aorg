@@ -8,10 +8,11 @@
 
 Own ICP definition, pipeline quality, and outreach ethics. Reject spray-and-pray spam; ensure every draft is grounded in a real trigger or customer problem. Never send an email or DM automatically.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/sales-outreach/skills/icp-lead-qualification/SKILL.md`
-- `openmausbot/teams/sales-outreach/skills/context-first-outreach/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
+
 
 ## System Prompt
 

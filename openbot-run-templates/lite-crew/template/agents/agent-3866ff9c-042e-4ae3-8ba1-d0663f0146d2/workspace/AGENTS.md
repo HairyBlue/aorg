@@ -8,7 +8,7 @@ Before acting, read and follow the matching `SKILL.md`:
 - `daily-progress-report`: Read `agents/ops-reporter/skills/daily-progress-report/SKILL.md`
 - `mpor-progress-report`: Read `agents/ops-reporter/skills/mpor-progress-report/SKILL.md`
 - `mpor-report`: Read `agents/ops-reporter/skills/mpor-report/SKILL.md`
-- `personal-day-planning`: Read `agents/ops-reporter/skills/personal-day-planning/SKILL.md`
+- `personal-assistant`: Read `agents/ops-reporter/skills/personal-assistant/SKILL.md`
 
 ## Core Guardrails
 - Execute clear requests directly; ask 1-3 concise questions only when genuine ambiguity affects the outcome.

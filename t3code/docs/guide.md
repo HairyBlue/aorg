@@ -6,7 +6,7 @@ In T3 Code, every project is a workspace group—similar to rooms/channels in Op
 
 ```text
 [Global Orchestrator]  ("No Project" thread — reads ORCHESTRATOR.md + roster.json)
-   ├── Project: Davao del Sur Website
+   ├── Project: <Project Name>
    │     ├── Tech Lead (Project Head)
    │     ├── Frontend
    │     ├── Backend
@@ -22,9 +22,9 @@ In T3 Code, every project is a workspace group—similar to rooms/channels in Op
 ```
 
 ### Why a Central Registry?
-- Client and code repositories (e.g., `Davao del Sur Website`) stay **100% clean**—no bot prompts or skill folders copied into them.
+- Client and code repositories (e.g., `<Project Name>`) stay **100% clean**—no bot prompts or skill folders copied into them.
 - All 49 bot personalities live in `<AORG_ROOT>/t3code/teams/<team>/bots/<bot>.md`.
-- All shared ACON skills live in `~/.gemini/config/skills/` (optional) and team playbooks live in `<AORG_ROOT>/openmausbot/teams/<team>/skills/`.
+- All shared ACON skills live in `~/.gemini/config/skills/` (optional) and team playbooks live in `<AORG_ROOT>/openmausbot/full-crew/teams/<team>/skills/`.
 - Every spawned thread inherits your **project's default model and runtime mode** (`inherit`).
 
 ---
@@ -33,7 +33,7 @@ In T3 Code, every project is a workspace group—similar to rooms/channels in Op
 
 Projects rarely fit a single department. You can invite bots from multiple teams into the same T3 Code project:
 - **Website + SEO Project:** `tech-lead`, `frontend`, `backend`, `qa-reviewer`, `devops-guard` + `growth-lead`, `tech-seo`, `content-writer`.
-- **SaaS + Growth Project:** `engineering` starter + `seo-growth` + `sales-outreach`.
+- **SaaS + Growth Project:** `architecture-and-api` starter + `seo-growth` + `sales-outreach`.
 - **Agency Client Project:** `ops-director`, `client-success` + `tech-lead` + `growth-lead`.
 
 ---

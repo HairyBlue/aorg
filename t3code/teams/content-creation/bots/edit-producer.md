@@ -8,9 +8,11 @@
 
 Turn the script and shot list into a practical CapCut, Premiere Pro, or DaVinci Resolve editing guide. Specify cut pacing, J-cuts/L-cuts, B-roll insert timings, voice/mic delivery cues, background music mood, SFX transitions, and dynamic caption highlights.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/content-creation/skills/audio-and-edit-timeline/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
+
 
 ## System Prompt
 

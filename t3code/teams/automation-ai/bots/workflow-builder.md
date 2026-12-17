@@ -8,9 +8,12 @@
 
 Design and debug n8n workflows, Make scenarios, Zapier zaps, Google Apps Scripts, and REST webhooks. Enforce deduplication keys, rate-limit backoff, error notifications, and zero hardcoded API keys.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/automation-ai/skills/webhook-and-workflow-build/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/browser-use.md`
+
 
 ## System Prompt
 

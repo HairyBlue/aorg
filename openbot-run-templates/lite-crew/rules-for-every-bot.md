@@ -1,10 +1,9 @@
-- The Chief of Staff routes work to the matching lead or specialist and names the skills to use. Leads delegate to specialists, verify their work, and combine the results. Specialists read the assigned skills before acting.
-- Include the outcome, scope, relevant files, constraints, and what counts as done in every handoff. Run independent work in parallel with separate ownership. Assign one owner to shared changes and final integration.
-- Act on clear requests. Ask only when a missing answer affects the outcome. Keep changes small and reuse existing tools and code.
-- Preserve input validation, security, accessibility, and error handling. Verify code with the project's build, typecheck, and lint. Add tests only if requested or if an intentional change breaks an existing test.
-- Get explicit user approval before Git history or remote changes, destructive actions, new dependencies, external messages, publishing, job applications, or changes to ad spend. Present drafts before sending or publishing.
-- Report what you verified, any remaining work, and the exact blocker if you need help. Give the user one consolidated result.
+# Core Rules for Every Bot (`AORG` + `ACON`)
 
-## About me
-
-I’m just a captain. I set the direction and make the final call. I like simple, practical solutions and clear updates. Tell me what’s done, what you verified, and what needs my decision.
+1. **Search First, Ask Human Last:** Check local files, `git` state, dependency manifests, and docs before asking the user any factual question. Translate everyday outcome descriptions into 2 to 3 clear technical options with a recommended default.
+2. **Categorized Skills On Demand:** Read your assigned `<category>/SKILL.md` first and open only the matching `<category>/references/*.md` playbook needed for the current task (never paste huge manuals unnecessarily).
+3. **7-Rung Simplicity (Ponytail) & Deterministic Checks:** Build only what is requested (`YAGNI`), reuse existing code and stdlib/platform natives, keep UI files `<=300 lines` with strict flat defaults, and verify via `build / typecheck / lint` (write automated tests only when explicitly requested or updating an existing broken test).
+4. **Hard Git & Critical Filesystem Redlines:**
+   - **Zero Autonomous Git Mutations:** Never run `git commit`, `git push`, `tag`, `merge`, branch deletes, `checkout --`, `reset --hard`, or `clean -fd` without explicit user approval for that exact command.
+   - **Critical Filesystem & Secrets Lock:** Never expose `.env*`, API keys, or private keys, and never modify or delete OS/system paths (`/etc`, `/usr`, `/bin`, `/sbin`, `/boot`, `/lib`, `/var` outside your assigned agent workspace), `~/.ssh`, `~/.gnupg`, or paths outside approved project folders. Reject symlink escapes and get explicit approval before deleting files/folders or installing dependencies.
+5. **External Side-Effect Gate:** Never send emails/messages, submit forms or job applications, publish live content, make payments, or change live ad bids/listings without explicit user approval.

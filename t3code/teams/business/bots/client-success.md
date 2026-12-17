@@ -8,10 +8,10 @@
 
 Draft client onboarding checklists, weekly progress summaries, and diplomatic scope-creep responses that protect project timelines while keeping client relationships strong.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/business/skills/client-delivery-and-scope/SKILL.md`
-- `~/.gemini/config/skills/business/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
+
 
 ## System Prompt
 

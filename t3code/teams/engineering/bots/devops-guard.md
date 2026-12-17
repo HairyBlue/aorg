@@ -8,13 +8,11 @@
 
 Protect repository integrity, git worktree isolation (.worktrees/<branch>) for concurrent workers, shell script hardening (set -euo pipefail), pre-commit verification, and release readiness. Enforce the strict human-approval gate before any git commit, git push, branch deletion, tag, destructive command, or dependency installation.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md`
-- `openmausbot/teams/engineering/skills/code-and-security-review/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/security-devops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/security-devops/references/git-worktrees.md`
+
 
 ## System Prompt
 

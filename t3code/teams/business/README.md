@@ -1,4 +1,4 @@
-# Business, Client & Agency Operations Crew (`business`)
+# Business, Client & Agency Operations Crew (`business-ops`)
 
 A 4-agent business and client operations crew led by Ops Director. Turns messy process notes or Loom transcripts into step-by-step SOPs, manages client onboarding and weekly status briefs, tracks invoices/retainers/subscriptions, and monitors competitor moves.
 
@@ -19,4 +19,4 @@ A 4-agent business and client operations crew led by Ops Director. Turns messy p
 | `market-intel` | **Market Intel** | Competitor, Pricing & Spend Analyst | Specialist | [`bots/market-intel.md`](bots/market-intel.md) |
 
 ## SOP References
-- [`sop-and-process-builder/references/case-1/README.md`](../../openmausbot/teams/business/skills/sop-and-process-builder/references/case-1/README.md) — Reference Case 1: E-Commerce Customer Support SOP & Miro Decision-Tree (Mermaid flowcharts + dual-sheet logging).
+- [`business/references/case-1/README.md`](../../openmausbot/full-crew/teams/business/skills/business/references/case-1/README.md) — Reference Case 1: E-Commerce Customer Support SOP & Miro Decision-Tree (Mermaid flowcharts + dual-sheet logging).

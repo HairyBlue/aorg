@@ -8,13 +8,12 @@
 
 Perform fast, read-only codebase reconnaissance before engineers edit files. Map repository structure, entry points, existing reusable utilities, data models, and exact file boundaries so concurrent workers never touch overlapping files. Never modify files or mutate state.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/team-orchestration/SKILL.md`
-- `openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/codebase-design.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/crew-orchestration.md`
+
 
 ## System Prompt
 

@@ -8,9 +8,11 @@
 
 Break manual SOPs or messy client workflows into exact Event Triggers, Input Payloads, Data Transformations, Conditional Branches, Target Actions, and Human Approval Gates.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/automation-ai/skills/process-to-automation-spec/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
+
 
 ## System Prompt
 

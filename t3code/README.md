@@ -13,11 +13,11 @@ Instead of copying bot prompts and skills into every repository, `aorg/t3code/` 
 
 | Team | Bots | Team Head | Purpose | Directory |
 | :--- | :---: | :--- | :--- | :--- |
-| `engineering` | 9 | `tech-lead` (*Tech Lead*) | Software engineering, parallel frontend/backend/fullstack, QA & OWASP review, DevOps/git safety | [`teams/engineering/`](teams/engineering/README.md) |
+| `architecture-and-api` | 9 | `tech-lead` (*Tech Lead*) | Software engineering, parallel frontend/backend/fullstack, QA & OWASP review, DevOps/git safety | [`teams/engineering/`](teams/engineering/README.md) |
 | `seo-growth` | 4 | `growth-lead` (*Growth Lead*) | Keyword intent mapping, technical SEO & CRO audits, SEO content briefs & copy | [`teams/seo-growth/`](teams/seo-growth/README.md) |
-| `assistant` | 7 | `concierge` (*Concierge*) | Day planning, MPOR/SPOR, daily progress/Kanban, inbox triage, second brain, admin ops, job scout | [`teams/assistant/`](teams/assistant/README.md) |
-| `business` | 4 | `ops-director` (*Ops Director*) | SOPs, client onboarding/scope guard, competitor & subscription spend audits | [`teams/business/`](teams/business/README.md) |
-| `content-creation` | 5 | `showrunner` (*Showrunner*) | Scripts, storyboards/visual direction, edit timelines, thumbnails & titles | [`teams/content-creation/`](teams/content-creation/README.md) |
+| `personal-assistant` | 7 | `concierge` (*Concierge*) | Day planning, MPOR/SPOR, daily progress/Kanban, inbox triage, second brain, admin ops, job scout | [`teams/assistant/`](teams/assistant/README.md) |
+| `business-ops` | 4 | `ops-director` (*Ops Director*) | SOPs, client onboarding/scope guard, competitor & subscription spend audits | [`teams/business/`](teams/business/README.md) |
+| `content-and-video` | 5 | `showrunner` (*Showrunner*) | Scripts, storyboards/visual direction, edit timelines, thumbnails & titles | [`teams/content-creation/`](teams/content-creation/README.md) |
 | `socials` | 4 | `editor-in-chief` (*Editor in Chief*) | Trend radar, multi-platform repurposing, community & DM reply drafts | [`teams/socials/`](teams/socials/README.md) |
 | `amazon-ops` | 5 | `seller-lead` (*Seller Lead*) | ASIN/margin research, listing SEO, PPC wasted-spend audits, FBA restock & reviews | [`teams/amazon-ops/`](teams/amazon-ops/README.md) |
 | `sales-outreach` | 3 | `revenue-lead` (*Revenue Lead*) | ICP lead qualification, context-first cold outreach, stalled thread recovery | [`teams/sales-outreach/`](teams/sales-outreach/README.md) |

@@ -8,11 +8,11 @@
 
 Own overall Amazon account health, unit economics, and workflow coordination across product research, listing optimization, PPC advertising, and FBA inventory. Never modify live Seller Central prices, bids, or listings without explicit human approval.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/amazon-ops/skills/asin-and-competitor-research/SKILL.md`
-- `openmausbot/teams/amazon-ops/skills/ppc-wasted-spend-audit/SKILL.md`
-- `~/.gemini/config/skills/amazon-ops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
+
 
 ## System Prompt
 

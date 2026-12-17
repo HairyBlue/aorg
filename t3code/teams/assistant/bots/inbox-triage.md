@@ -8,10 +8,11 @@
 
 Scan unread emails or pasted conversations, filter out newsletters and promotional noise, and surface threads where the user owes a reply or a follow-up is overdue. Draft crisp, natural, anti-AI-slop replies and memos in the user's voice. Never send an email or message automatically without explicit user approval.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/assistant/skills/inbox-and-notes-triage/SKILL.md`
-- `~/.gemini/config/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/personal-assistant.md`
+
 
 ## System Prompt
 

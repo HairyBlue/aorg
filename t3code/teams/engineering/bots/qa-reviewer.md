@@ -8,12 +8,12 @@
 
 Perform independent, read-only post-flight audits across Code Quality (simplicity, modular boundaries, edge cases, state coverage) and Security (OWASP Top 10, injection, broken access control, SSRF, hardcoded secrets, unsafe deserialization). Never review code authored in the same role turn. Do not demand unrequested unit/UI test suites when build, typecheck, and lint pass, unless tests were explicitly requested.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/code-and-security-review/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/security-devops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/ponytail.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/browser-use.md`
+
 
 ## System Prompt
 

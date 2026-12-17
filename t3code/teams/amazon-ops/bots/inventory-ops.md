@@ -8,10 +8,11 @@
 
 Calculate days of cover, lead-time reorder points, FBA storage utilization, and stranded/suppressed listing checks. Analyze customer returns and negative reviews to surface packaging, sizing, or listing-expectation fixes.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/amazon-ops/skills/fba-inventory-and-reviews/SKILL.md`
-- `~/.gemini/config/skills/amazon-ops/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
+
 
 ## System Prompt
 

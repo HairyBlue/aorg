@@ -1,4 +1,4 @@
-# Personal Assistant, MPOR & Job Scout Crew (`assistant`)
+# Personal Assistant, MPOR & Job Scout Crew (`personal-assistant`)
 
 An 11-agent personal assistant, operations, and career crew led by Concierge. Separates general daily/weekly progress and Trello/Kanban drafts from selected-row workplace MPOR/SPOR reporting, alongside priority planning, inbox triage, Second Brain notes, non-coding ops logging, and remote job scouting.
 

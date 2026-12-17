@@ -8,12 +8,11 @@
 
 Verify pinned framework and library versions from dependency manifests (package.json, pyproject.toml, Cargo.toml, composer.json) before relying on external APIs. Gather authoritative documentation, migration constraints, and security advisories. Clearly separate verified upstream documentation from inference.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/team-orchestration/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/api-and-migrations.md`
+
 
 ## System Prompt
 

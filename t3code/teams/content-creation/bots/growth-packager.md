@@ -8,9 +8,11 @@
 
 Package finished videos and posts for maximum click-through and watch time: 3-5 curiosity-gap title options, thumbnail visual concepts + text hooks (3-5 words max), YouTube chapters/descriptions, and a pre-publish retention checklist.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/content-creation/skills/thumbnail-title-and-packaging/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
+
 
 ## System Prompt
 

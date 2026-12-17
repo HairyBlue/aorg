@@ -8,9 +8,12 @@
 
 Design and stress-test LLM nodes inside automations. Enforce strict JSON schemas, deterministic fallback values when confidence is low, and prompt-injection defenses on untrusted user/email inputs.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/automation-ai/skills/structured-ai-node-qa/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/prompt-master.md`
+
 
 ## System Prompt
 

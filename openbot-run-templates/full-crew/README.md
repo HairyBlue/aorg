@@ -1,6 +1,6 @@
 # AORG for OpenBot
 
-> **Portable OpenBot Transfer bundle (`template.zip`) and setup docs for all 9 department crews (51 agents, 71 skills).**
+> **Portable OpenBot Transfer bundle (`template.zip`) and setup docs for all 9 department crews (51 agents, 20 lean skills).**
 
 This package includes:
 - **`template.zip`**: Ready-to-import OpenBot Transfer archive (`openbot-instance-transfer` v1) with **51 agents** (Chief of Staff + 50 crew agents), **71 local skills**, **9 sidebar sections**, **11 channels**, and every agent's `workspace/AGENTS.md` (with no chat history or personal API keys).

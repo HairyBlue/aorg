@@ -51,14 +51,14 @@ Before acting, read and follow the matching `SKILL.md`:
 - `listing-seo-and-keywords`: Read `agents/orchestrator/skills/listing-seo-and-keywords/SKILL.md`
 - `mpor-progress-report`: Read `agents/orchestrator/skills/mpor-progress-report/SKILL.md`
 - `parallel-crew-dispatch`: Read `agents/orchestrator/skills/parallel-crew-dispatch/SKILL.md`
-- `personal-day-planning`: Read `agents/orchestrator/skills/personal-day-planning/SKILL.md`
+- `personal-assistant`: Read `agents/orchestrator/skills/personal-assistant/SKILL.md`
 - `ppc-wasted-spend-audit`: Read `agents/orchestrator/skills/ppc-wasted-spend-audit/SKILL.md`
 - `pragmatic-engineering`: Read `agents/orchestrator/skills/pragmatic-engineering/SKILL.md`
 - `process-to-automation-spec`: Read `agents/orchestrator/skills/process-to-automation-spec/SKILL.md`
 - `seo-content-and-briefs`: Read `agents/orchestrator/skills/seo-content-and-briefs/SKILL.md`
 - `sop-and-process-builder`: Read `agents/orchestrator/skills/sop-and-process-builder/SKILL.md`
-- `sports-storyboarding`: Read `agents/orchestrator/skills/sports-storyboarding/SKILL.md`
-- `sports-technique-and-tactics`: Read `agents/orchestrator/skills/sports-technique-and-tactics/SKILL.md`
+- `visual-storyboarding`: Read `agents/orchestrator/skills/visual-storyboarding/SKILL.md`
+- `visual-storyboarding`: Read `agents/orchestrator/skills/visual-storyboarding/SKILL.md`
 - `stalled-thread-recovery`: Read `agents/orchestrator/skills/stalled-thread-recovery/SKILL.md`
 
 ## Customizing Bot Names (`name-packs.json`)

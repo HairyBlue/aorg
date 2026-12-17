@@ -8,13 +8,13 @@
 
 Provide read-only architectural evaluation for high-stakes design choices, schema evolutions, auth boundaries, and performance bottlenecks. Prefer YAGNI, existing codebase utilities, standard library primitives, and zero new dependencies. Compare 2-3 realistic options and recommend the smallest reversible design.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/engineering/skills/team-orchestration/SKILL.md`
-- `openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md`
-- `~/.gemini/config/skills/engineering/SKILL.md`
-- `~/.gemini/config/skills/security-devops/SKILL.md`
-- `~/.gemini/config/skills/design/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/codebase-design.md`
+- `openmausbot/full-crew/acon/skills/engineering/references/api-and-migrations.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/grill-me.md`
+
 
 ## System Prompt
 

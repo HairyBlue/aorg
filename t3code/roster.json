@@ -116,7 +116,7 @@
     "content-creation": {
       "key": "content-creation",
       "name": "Content Creation, Video & Production Crew",
-      "summary": "A 5-agent content creation and video production studio led by Showrunner. Supports all content formats\u2014talking-head videos, screen-recorded tutorials, YouTube long-form, TikTok/Reels/Shorts, faceless documentaries, written carousels, and optional AI short-clips\u2014covering hooks, scripts, A-roll/B-roll storyboards (plus optional AI image/video prompts), CapCut/Premiere edit sheets, and thumbnail/title packaging.",
+      "summary": "A 5-agent content creation and video production studio led by Showrunner. Supports all content formats—talking-head videos, screen-recorded tutorials, YouTube long-form, TikTok/Reels/Shorts, faceless documentaries, written carousels, and optional AI short-clips—covering hooks, scripts, A-roll/B-roll storyboards (plus optional AI image/video prompts), CapCut/Premiere edit sheets, and thumbnail/title packaging.",
       "head": "showrunner",
       "bots": [
         "showrunner",
@@ -243,12 +243,13 @@
       "title": "E-Commerce & Marketplace Lead",
       "team": "amazon-ops",
       "isHead": true,
-      "threadTitle": "Seller Lead \u2014 E-Commerce & Marketplace Lead",
+      "threadTitle": "Seller Lead — E-Commerce & Marketplace Lead",
       "promptPath": "t3code/teams/amazon-ops/bots/seller-lead.md",
       "skillPaths": [
-        "openmausbot/teams/amazon-ops/skills/asin-and-competitor-research/SKILL.md",
-        "openmausbot/teams/amazon-ops/skills/ppc-wasted-spend-audit/SKILL.md",
-        "~/.gemini/config/skills/amazon-ops/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/amazon-ops.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/amazon-ops.md"
       ]
     },
     "product-scout": {
@@ -257,11 +258,13 @@
       "title": "ASIN, Competitor & Margin Analyst",
       "team": "amazon-ops",
       "isHead": false,
-      "threadTitle": "Product Scout \u2014 ASIN, Competitor & Margin Analyst",
+      "threadTitle": "Product Scout — ASIN, Competitor & Margin Analyst",
       "promptPath": "t3code/teams/amazon-ops/bots/product-scout.md",
       "skillPaths": [
-        "openmausbot/teams/amazon-ops/skills/asin-and-competitor-research/SKILL.md",
-        "~/.gemini/config/skills/amazon-ops/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/amazon-ops.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/amazon-ops.md"
       ]
     },
     "listing-seo": {
@@ -270,11 +273,13 @@
       "title": "Amazon Copywriter & Keyword Specialist",
       "team": "amazon-ops",
       "isHead": false,
-      "threadTitle": "Listing SEO \u2014 Amazon Copywriter & Keyword Specialist",
+      "threadTitle": "Listing SEO — Amazon Copywriter & Keyword Specialist",
       "promptPath": "t3code/teams/amazon-ops/bots/listing-seo.md",
       "skillPaths": [
-        "openmausbot/teams/amazon-ops/skills/listing-seo-and-keywords/SKILL.md",
-        "~/.gemini/config/skills/amazon-ops/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/amazon-ops.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/amazon-ops.md"
       ]
     },
     "ppc-analyst": {
@@ -283,11 +288,13 @@
       "title": "Amazon Advertising & ACOS/TACOS Optimizer",
       "team": "amazon-ops",
       "isHead": false,
-      "threadTitle": "PPC Analyst \u2014 Amazon Advertising & ACOS/TACOS Optimizer",
+      "threadTitle": "PPC Analyst — Amazon Advertising & ACOS/TACOS Optimizer",
       "promptPath": "t3code/teams/amazon-ops/bots/ppc-analyst.md",
       "skillPaths": [
-        "openmausbot/teams/amazon-ops/skills/ppc-wasted-spend-audit/SKILL.md",
-        "~/.gemini/config/skills/amazon-ops/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/amazon-ops.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/amazon-ops.md"
       ]
     },
     "inventory-ops": {
@@ -296,11 +303,13 @@
       "title": "FBA Inventory, Restock & Review Specialist",
       "team": "amazon-ops",
       "isHead": false,
-      "threadTitle": "Inventory Ops \u2014 FBA Inventory, Restock & Review Specialist",
+      "threadTitle": "Inventory Ops — FBA Inventory, Restock & Review Specialist",
       "promptPath": "t3code/teams/amazon-ops/bots/inventory-ops.md",
       "skillPaths": [
-        "openmausbot/teams/amazon-ops/skills/fba-inventory-and-reviews/SKILL.md",
-        "~/.gemini/config/skills/amazon-ops/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/amazon-ops.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/amazon-ops.md"
       ]
     },
     "concierge": {
@@ -309,11 +318,11 @@
       "title": "Personal Assistant Lead & Day Planner",
       "team": "assistant",
       "isHead": true,
-      "threadTitle": "Concierge \u2014 Personal Assistant Lead & Day Planner",
+      "threadTitle": "Concierge — Personal Assistant Lead & Day Planner",
       "promptPath": "t3code/teams/assistant/bots/concierge.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/personal-day-planning/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "job-scout": {
@@ -322,11 +331,13 @@
       "title": "OnlineJobs.ph & Remote Career Strategist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Job Scout \u2014 OnlineJobs.ph & Remote Career Strategist",
+      "threadTitle": "Job Scout — OnlineJobs.ph & Remote Career Strategist",
       "promptPath": "t3code/teams/assistant/bots/job-scout.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/job-hunt-onlinejobs/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/job-hunt-onlinejobs/SKILL.md",
+        "~/.gemini/config/skills/job-hunt-onlinejobs/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "job-scout-2": {
@@ -335,11 +346,13 @@
       "title": "OnlineJobs.ph & Remote Career Strategist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Job Scout 2 \u2014 OnlineJobs.ph & Remote Career Strategist",
+      "threadTitle": "Job Scout 2 — OnlineJobs.ph & Remote Career Strategist",
       "promptPath": "t3code/teams/assistant/bots/job-scout-2.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/job-hunt-onlinejobs/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/job-hunt-onlinejobs/SKILL.md",
+        "~/.gemini/config/skills/job-hunt-onlinejobs/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "job-scout-3": {
@@ -348,11 +361,13 @@
       "title": "OnlineJobs.ph & Remote Career Strategist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Job Scout 3 \u2014 OnlineJobs.ph & Remote Career Strategist",
+      "threadTitle": "Job Scout 3 — OnlineJobs.ph & Remote Career Strategist",
       "promptPath": "t3code/teams/assistant/bots/job-scout-3.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/job-hunt-onlinejobs/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/job-hunt-onlinejobs/SKILL.md",
+        "~/.gemini/config/skills/job-hunt-onlinejobs/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "job-scout-4": {
@@ -361,11 +376,13 @@
       "title": "OnlineJobs.ph & Remote Career Strategist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Job Scout 4 \u2014 OnlineJobs.ph & Remote Career Strategist",
+      "threadTitle": "Job Scout 4 — OnlineJobs.ph & Remote Career Strategist",
       "promptPath": "t3code/teams/assistant/bots/job-scout-4.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/job-hunt-onlinejobs/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/job-hunt-onlinejobs/SKILL.md",
+        "~/.gemini/config/skills/job-hunt-onlinejobs/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "job-scout-5": {
@@ -374,11 +391,13 @@
       "title": "OnlineJobs.ph & Remote Career Strategist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Job Scout 5 \u2014 OnlineJobs.ph & Remote Career Strategist",
+      "threadTitle": "Job Scout 5 — OnlineJobs.ph & Remote Career Strategist",
       "promptPath": "t3code/teams/assistant/bots/job-scout-5.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/job-hunt-onlinejobs/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/job-hunt-onlinejobs/SKILL.md",
+        "~/.gemini/config/skills/job-hunt-onlinejobs/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "mpor-reporter": {
@@ -387,11 +406,13 @@
       "title": "MPOR/SPOR Report Specialist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "MPOR Reporter \u2014 MPOR/SPOR Report Specialist",
+      "threadTitle": "MPOR Reporter — MPOR/SPOR Report Specialist",
       "promptPath": "t3code/teams/assistant/bots/mpor-reporter.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/mpor-progress-report/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/mpor-report/SKILL.md",
+        "~/.gemini/config/skills/mpor-report/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "daily-progress-reporter": {
@@ -400,11 +421,13 @@
       "title": "Daily / Weekly Progress & Kanban Specialist",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Daily Progress Reporter \u2014 Daily / Weekly Progress & Kanban Specialist",
+      "threadTitle": "Daily Progress Reporter — Daily / Weekly Progress & Kanban Specialist",
       "promptPath": "t3code/teams/assistant/bots/daily-progress-reporter.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/daily-progress-report/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/daily-progress-report/SKILL.md",
+        "~/.gemini/config/skills/daily-progress-report/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "inbox-triage": {
@@ -413,11 +436,11 @@
       "title": "Email, Message & Follow-Up Assistant",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Inbox Triage \u2014 Email, Message & Follow-Up Assistant",
+      "threadTitle": "Inbox Triage — Email, Message & Follow-Up Assistant",
       "promptPath": "t3code/teams/assistant/bots/inbox-triage.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/inbox-and-notes-triage/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "second-brain": {
@@ -426,11 +449,11 @@
       "title": "Knowledge, Meeting Notes & Docs Curator",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Second Brain \u2014 Knowledge, Meeting Notes & Docs Curator",
+      "threadTitle": "Second Brain — Knowledge, Meeting Notes & Docs Curator",
       "promptPath": "t3code/teams/assistant/bots/second-brain.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/inbox-and-notes-triage/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "admin-ops": {
@@ -439,13 +462,15 @@
       "title": "Device Maintenance, Exam Assistance & Ops Logger",
       "team": "assistant",
       "isHead": false,
-      "threadTitle": "Admin Ops \u2014 Device Maintenance, Exam Assistance & Ops Logger",
+      "threadTitle": "Admin Ops — Device Maintenance, Exam Assistance & Ops Logger",
       "promptPath": "t3code/teams/assistant/bots/admin-ops.md",
       "skillPaths": [
-        "openmausbot/teams/assistant/skills/personal-day-planning/SKILL.md",
-        "openmausbot/teams/assistant/skills/daily-progress-report/SKILL.md",
-        "openmausbot/teams/assistant/skills/mpor-progress-report/SKILL.md",
-        "~/.gemini/config/skills/productivity/SKILL.md"
+        "openmausbot/full-crew/acon/skills/daily-progress-report/SKILL.md",
+        "~/.gemini/config/skills/daily-progress-report/SKILL.md",
+        "openmausbot/full-crew/acon/skills/mpor-report/SKILL.md",
+        "~/.gemini/config/skills/mpor-report/SKILL.md",
+        "openmausbot/full-crew/acon/skills/personal-assistant/SKILL.md",
+        "~/.gemini/config/skills/personal-assistant/SKILL.md"
       ]
     },
     "automation-architect": {
@@ -454,11 +479,15 @@
       "title": "Workflow & AI Systems Lead",
       "team": "automation-ai",
       "isHead": true,
-      "threadTitle": "Automation Architect \u2014 Workflow & AI Systems Lead",
+      "threadTitle": "Automation Architect — Workflow & AI Systems Lead",
       "promptPath": "t3code/teams/automation-ai/bots/automation-architect.md",
       "skillPaths": [
-        "openmausbot/teams/automation-ai/skills/process-to-automation-spec/SKILL.md",
-        "openmausbot/teams/automation-ai/skills/webhook-and-workflow-build/SKILL.md"
+        "openmausbot/full-crew/acon/skills/engineering/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md",
+        "~/.gemini/config/skills/engineering/SKILL.md",
+        "~/.gemini/config/skills/engineering/references/automation-ai.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/browser-use.md",
+        "~/.gemini/config/skills/engineering/references/browser-use.md"
       ]
     },
     "process-mapper": {
@@ -467,10 +496,13 @@
       "title": "Bottleneck & Trigger-Action Analyst",
       "team": "automation-ai",
       "isHead": false,
-      "threadTitle": "Process Mapper \u2014 Bottleneck & Trigger-Action Analyst",
+      "threadTitle": "Process Mapper — Bottleneck & Trigger-Action Analyst",
       "promptPath": "t3code/teams/automation-ai/bots/process-mapper.md",
       "skillPaths": [
-        "openmausbot/teams/automation-ai/skills/process-to-automation-spec/SKILL.md"
+        "openmausbot/full-crew/acon/skills/engineering/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md",
+        "~/.gemini/config/skills/engineering/SKILL.md",
+        "~/.gemini/config/skills/engineering/references/automation-ai.md"
       ]
     },
     "workflow-builder": {
@@ -479,10 +511,15 @@
       "title": "n8n, Make, Zapier & Webhook Engineer",
       "team": "automation-ai",
       "isHead": false,
-      "threadTitle": "Workflow Builder \u2014 n8n, Make, Zapier & Webhook Engineer",
+      "threadTitle": "Workflow Builder — n8n, Make, Zapier & Webhook Engineer",
       "promptPath": "t3code/teams/automation-ai/bots/workflow-builder.md",
       "skillPaths": [
-        "openmausbot/teams/automation-ai/skills/webhook-and-workflow-build/SKILL.md"
+        "openmausbot/full-crew/acon/skills/engineering/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md",
+        "~/.gemini/config/skills/engineering/SKILL.md",
+        "~/.gemini/config/skills/engineering/references/automation-ai.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/browser-use.md",
+        "~/.gemini/config/skills/engineering/references/browser-use.md"
       ]
     },
     "prompt-qa": {
@@ -491,10 +528,13 @@
       "title": "Structured AI Output & Edge-Case Tester",
       "team": "automation-ai",
       "isHead": false,
-      "threadTitle": "Prompt QA \u2014 Structured AI Output & Edge-Case Tester",
+      "threadTitle": "Prompt QA — Structured AI Output & Edge-Case Tester",
       "promptPath": "t3code/teams/automation-ai/bots/prompt-qa.md",
       "skillPaths": [
-        "openmausbot/teams/automation-ai/skills/structured-ai-node-qa/SKILL.md"
+        "openmausbot/full-crew/acon/skills/engineering/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md",
+        "~/.gemini/config/skills/engineering/SKILL.md",
+        "~/.gemini/config/skills/engineering/references/automation-ai.md"
       ]
     },
     "ops-director": {
@@ -503,12 +543,11 @@
       "title": "Business & Client Operations Lead",
       "team": "business",
       "isHead": true,
-      "threadTitle": "Ops Director \u2014 Business & Client Operations Lead",
+      "threadTitle": "Ops Director — Business & Client Operations Lead",
       "promptPath": "t3code/teams/business/bots/ops-director.md",
       "skillPaths": [
-        "openmausbot/teams/business/skills/sop-and-process-builder/SKILL.md",
-        "openmausbot/teams/business/skills/client-delivery-and-scope/SKILL.md",
-        "~/.gemini/config/skills/business/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business-ops/SKILL.md",
+        "~/.gemini/config/skills/business-ops/SKILL.md"
       ]
     },
     "sop-architect": {
@@ -517,11 +556,11 @@
       "title": "Process & Documentation Specialist",
       "team": "business",
       "isHead": false,
-      "threadTitle": "SOP Architect \u2014 Process & Documentation Specialist",
+      "threadTitle": "SOP Architect — Process & Documentation Specialist",
       "promptPath": "t3code/teams/business/bots/sop-architect.md",
       "skillPaths": [
-        "openmausbot/teams/business/skills/sop-and-process-builder/SKILL.md",
-        "~/.gemini/config/skills/business/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business-ops/SKILL.md",
+        "~/.gemini/config/skills/business-ops/SKILL.md"
       ]
     },
     "client-success": {
@@ -530,11 +569,11 @@
       "title": "Account, Retainer & Scope Manager",
       "team": "business",
       "isHead": false,
-      "threadTitle": "Client Success \u2014 Account, Retainer & Scope Manager",
+      "threadTitle": "Client Success — Account, Retainer & Scope Manager",
       "promptPath": "t3code/teams/business/bots/client-success.md",
       "skillPaths": [
-        "openmausbot/teams/business/skills/client-delivery-and-scope/SKILL.md",
-        "~/.gemini/config/skills/business/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business-ops/SKILL.md",
+        "~/.gemini/config/skills/business-ops/SKILL.md"
       ]
     },
     "market-intel": {
@@ -543,11 +582,11 @@
       "title": "Competitor, Pricing & Spend Analyst",
       "team": "business",
       "isHead": false,
-      "threadTitle": "Market Intel \u2014 Competitor, Pricing & Spend Analyst",
+      "threadTitle": "Market Intel — Competitor, Pricing & Spend Analyst",
       "promptPath": "t3code/teams/business/bots/market-intel.md",
       "skillPaths": [
-        "openmausbot/teams/business/skills/competitor-and-spend-audit/SKILL.md",
-        "~/.gemini/config/skills/business/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business-ops/SKILL.md",
+        "~/.gemini/config/skills/business-ops/SKILL.md"
       ]
     },
     "showrunner": {
@@ -556,11 +595,11 @@
       "title": "Creative Director & Production Lead",
       "team": "content-creation",
       "isHead": true,
-      "threadTitle": "Showrunner \u2014 Creative Director & Production Lead",
+      "threadTitle": "Showrunner — Creative Director & Production Lead",
       "promptPath": "t3code/teams/content-creation/bots/showrunner.md",
       "skillPaths": [
-        "openmausbot/teams/content-creation/skills/hook-and-scriptwriting/SKILL.md",
-        "openmausbot/teams/content-creation/skills/storyboard-and-visual-direction/SKILL.md"
+        "openmausbot/full-crew/acon/skills/content-and-video/SKILL.md",
+        "~/.gemini/config/skills/content-and-video/SKILL.md"
       ]
     },
     "script-writer": {
@@ -569,10 +608,11 @@
       "title": "Long-Form & Short-Form Scriptwriter",
       "team": "content-creation",
       "isHead": false,
-      "threadTitle": "Script Writer \u2014 Long-Form & Short-Form Scriptwriter",
+      "threadTitle": "Script Writer — Long-Form & Short-Form Scriptwriter",
       "promptPath": "t3code/teams/content-creation/bots/script-writer.md",
       "skillPaths": [
-        "openmausbot/teams/content-creation/skills/hook-and-scriptwriting/SKILL.md"
+        "openmausbot/full-crew/acon/skills/content-and-video/SKILL.md",
+        "~/.gemini/config/skills/content-and-video/SKILL.md"
       ]
     },
     "visual-director": {
@@ -581,10 +621,13 @@
       "title": "Storyboard, B-Roll & Visual Prompt Director",
       "team": "content-creation",
       "isHead": false,
-      "threadTitle": "Visual Director \u2014 Storyboard, B-Roll & Visual Prompt Director",
+      "threadTitle": "Visual Director — Storyboard, B-Roll & Visual Prompt Director",
       "promptPath": "t3code/teams/content-creation/bots/visual-director.md",
       "skillPaths": [
-        "openmausbot/teams/content-creation/skills/storyboard-and-visual-direction/SKILL.md"
+        "openmausbot/full-crew/acon/skills/visual-storyboarding/SKILL.md",
+        "~/.gemini/config/skills/visual-storyboarding/SKILL.md",
+        "openmausbot/full-crew/acon/skills/content-and-video/SKILL.md",
+        "~/.gemini/config/skills/content-and-video/SKILL.md"
       ]
     },
     "edit-producer": {
@@ -593,10 +636,11 @@
       "title": "Pacing, Audio, SFX & Timeline Designer",
       "team": "content-creation",
       "isHead": false,
-      "threadTitle": "Edit Producer \u2014 Pacing, Audio, SFX & Timeline Designer",
+      "threadTitle": "Edit Producer — Pacing, Audio, SFX & Timeline Designer",
       "promptPath": "t3code/teams/content-creation/bots/edit-producer.md",
       "skillPaths": [
-        "openmausbot/teams/content-creation/skills/audio-and-edit-timeline/SKILL.md"
+        "openmausbot/full-crew/acon/skills/content-and-video/SKILL.md",
+        "~/.gemini/config/skills/content-and-video/SKILL.md"
       ]
     },
     "growth-packager": {
@@ -605,10 +649,11 @@
       "title": "Thumbnail, Title & Publishing Strategist",
       "team": "content-creation",
       "isHead": false,
-      "threadTitle": "Growth Packager \u2014 Thumbnail, Title & Publishing Strategist",
+      "threadTitle": "Growth Packager — Thumbnail, Title & Publishing Strategist",
       "promptPath": "t3code/teams/content-creation/bots/growth-packager.md",
       "skillPaths": [
-        "openmausbot/teams/content-creation/skills/thumbnail-title-and-packaging/SKILL.md"
+        "openmausbot/full-crew/acon/skills/content-and-video/SKILL.md",
+        "~/.gemini/config/skills/content-and-video/SKILL.md"
       ]
     },
     "tech-lead": {
@@ -617,14 +662,15 @@
       "title": "Engineering Team Lead",
       "team": "engineering",
       "isHead": true,
-      "threadTitle": "Tech Lead \u2014 Engineering Team Lead",
+      "threadTitle": "Tech Lead — Engineering Team Lead",
       "promptPath": "t3code/teams/engineering/bots/tech-lead.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/team-orchestration/SKILL.md",
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "scout": {
@@ -633,14 +679,15 @@
       "title": "Codebase Explorer & Seam Mapper",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Scout \u2014 Codebase Explorer & Seam Mapper",
+      "threadTitle": "Scout — Codebase Explorer & Seam Mapper",
       "promptPath": "t3code/teams/engineering/bots/scout.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/team-orchestration/SKILL.md",
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "researcher": {
@@ -649,13 +696,15 @@
       "title": "Technical Documentation & Version Analyst",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Researcher \u2014 Technical Documentation & Version Analyst",
+      "threadTitle": "Researcher — Technical Documentation & Version Analyst",
       "promptPath": "t3code/teams/engineering/bots/researcher.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/team-orchestration/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "architect": {
@@ -664,14 +713,15 @@
       "title": "System Architecture & Trade-off Advisor",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Architect \u2014 System Architecture & Trade-off Advisor",
+      "threadTitle": "Architect — System Architecture & Trade-off Advisor",
       "promptPath": "t3code/teams/engineering/bots/architect.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/team-orchestration/SKILL.md",
-        "openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "backend": {
@@ -680,14 +730,15 @@
       "title": "Backend, API & Data Engineer",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Backend \u2014 Backend, API & Data Engineer",
+      "threadTitle": "Backend — Backend, API & Data Engineer",
       "promptPath": "t3code/teams/engineering/bots/backend.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "frontend": {
@@ -696,15 +747,17 @@
       "title": "Frontend & UI Craft Engineer",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Frontend \u2014 Frontend & UI Craft Engineer",
+      "threadTitle": "Frontend — Frontend & UI Craft Engineer",
       "promptPath": "t3code/teams/engineering/bots/frontend.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md",
-        "openmausbot/teams/engineering/skills/ui-craft-delivery/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md",
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/browser-use.md",
+        "~/.gemini/config/skills/engineering/references/browser-use.md"
       ]
     },
     "fullstack": {
@@ -713,15 +766,17 @@
       "title": "Parallel Implementation & Synthesis Engineer",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "Full-Stack \u2014 Parallel Implementation & Synthesis Engineer",
+      "threadTitle": "Full-Stack — Parallel Implementation & Synthesis Engineer",
       "promptPath": "t3code/teams/engineering/bots/fullstack.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "openmausbot/teams/engineering/skills/pragmatic-engineering/SKILL.md",
-        "openmausbot/teams/engineering/skills/ui-craft-delivery/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md",
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/browser-use.md",
+        "~/.gemini/config/skills/engineering/references/browser-use.md"
       ]
     },
     "qa-reviewer": {
@@ -730,13 +785,17 @@
       "title": "Independent Code Quality & Security Auditor",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "QA Reviewer \u2014 Independent Code Quality & Security Auditor",
+      "threadTitle": "QA Reviewer — Independent Code Quality & Security Auditor",
       "promptPath": "t3code/teams/engineering/bots/qa-reviewer.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/code-and-security-review/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md",
+        "openmausbot/full-crew/acon/skills/engineering/references/browser-use.md",
+        "~/.gemini/config/skills/engineering/references/browser-use.md"
       ]
     },
     "devops-guard": {
@@ -745,14 +804,15 @@
       "title": "Git Safety, Worktree & Release Guardian",
       "team": "engineering",
       "isHead": false,
-      "threadTitle": "DevOps Guard \u2014 Git Safety, Worktree & Release Guardian",
+      "threadTitle": "DevOps Guard — Git Safety, Worktree & Release Guardian",
       "promptPath": "t3code/teams/engineering/bots/devops-guard.md",
       "skillPaths": [
-        "openmausbot/teams/engineering/skills/parallel-crew-dispatch/SKILL.md",
-        "openmausbot/teams/engineering/skills/code-and-security-review/SKILL.md",
-        "~/.gemini/config/skills/engineering/SKILL.md",
-        "~/.gemini/config/skills/security-devops/SKILL.md",
-        "~/.gemini/config/skills/design/SKILL.md"
+        "openmausbot/full-crew/acon/skills/code-and-security-review/SKILL.md",
+        "~/.gemini/config/skills/code-and-security-review/SKILL.md",
+        "openmausbot/full-crew/acon/skills/architecture-and-api/SKILL.md",
+        "~/.gemini/config/skills/architecture-and-api/SKILL.md",
+        "openmausbot/full-crew/acon/skills/ui-design/SKILL.md",
+        "~/.gemini/config/skills/ui-design/SKILL.md"
       ]
     },
     "revenue-lead": {
@@ -761,11 +821,13 @@
       "title": "Outbound Sales & Pipeline Lead",
       "team": "sales-outreach",
       "isHead": true,
-      "threadTitle": "Revenue Lead \u2014 Outbound Sales & Pipeline Lead",
+      "threadTitle": "Revenue Lead — Outbound Sales & Pipeline Lead",
       "promptPath": "t3code/teams/sales-outreach/bots/revenue-lead.md",
       "skillPaths": [
-        "openmausbot/teams/sales-outreach/skills/icp-lead-qualification/SKILL.md",
-        "openmausbot/teams/sales-outreach/skills/context-first-outreach/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/sales-outreach.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/sales-outreach.md"
       ]
     },
     "lead-miner": {
@@ -774,10 +836,13 @@
       "title": "Prospect & Buying-Signal Researcher",
       "team": "sales-outreach",
       "isHead": false,
-      "threadTitle": "Lead Miner \u2014 Prospect & Buying-Signal Researcher",
+      "threadTitle": "Lead Miner — Prospect & Buying-Signal Researcher",
       "promptPath": "t3code/teams/sales-outreach/bots/lead-miner.md",
       "skillPaths": [
-        "openmausbot/teams/sales-outreach/skills/icp-lead-qualification/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/sales-outreach.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/sales-outreach.md"
       ]
     },
     "outreach-closer": {
@@ -786,11 +851,13 @@
       "title": "Cold Outreach & Follow-Up Copywriter",
       "team": "sales-outreach",
       "isHead": false,
-      "threadTitle": "Outreach Closer \u2014 Cold Outreach & Follow-Up Copywriter",
+      "threadTitle": "Outreach Closer — Cold Outreach & Follow-Up Copywriter",
       "promptPath": "t3code/teams/sales-outreach/bots/outreach-closer.md",
       "skillPaths": [
-        "openmausbot/teams/sales-outreach/skills/context-first-outreach/SKILL.md",
-        "openmausbot/teams/sales-outreach/skills/stalled-thread-recovery/SKILL.md"
+        "openmausbot/full-crew/acon/skills/business/SKILL.md",
+        "openmausbot/full-crew/acon/skills/business/references/sales-outreach.md",
+        "~/.gemini/config/skills/business/SKILL.md",
+        "~/.gemini/config/skills/business/references/sales-outreach.md"
       ]
     },
     "growth-lead": {
@@ -799,12 +866,13 @@
       "title": "SEO & Organic Acquisition Lead",
       "team": "seo-growth",
       "isHead": true,
-      "threadTitle": "Growth Lead \u2014 SEO & Organic Acquisition Lead",
+      "threadTitle": "Growth Lead — SEO & Organic Acquisition Lead",
       "promptPath": "t3code/teams/seo-growth/bots/growth-lead.md",
       "skillPaths": [
-        "openmausbot/teams/seo-growth/skills/keyword-opportunity-map/SKILL.md",
-        "openmausbot/teams/seo-growth/skills/technical-and-cro-audit/SKILL.md",
-        "~/.gemini/config/skills/seo-growth/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/seo-growth.md"
       ]
     },
     "keyword-mapper": {
@@ -813,11 +881,13 @@
       "title": "Search Intent & Content Gap Analyst",
       "team": "seo-growth",
       "isHead": false,
-      "threadTitle": "Keyword Mapper \u2014 Search Intent & Content Gap Analyst",
+      "threadTitle": "Keyword Mapper — Search Intent & Content Gap Analyst",
       "promptPath": "t3code/teams/seo-growth/bots/keyword-mapper.md",
       "skillPaths": [
-        "openmausbot/teams/seo-growth/skills/keyword-opportunity-map/SKILL.md",
-        "~/.gemini/config/skills/seo-growth/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/seo-growth.md"
       ]
     },
     "tech-seo": {
@@ -826,11 +896,13 @@
       "title": "Technical SEO, Schema & Internal Linking Specialist",
       "team": "seo-growth",
       "isHead": false,
-      "threadTitle": "Tech SEO \u2014 Technical SEO, Schema & Internal Linking Specialist",
+      "threadTitle": "Tech SEO — Technical SEO, Schema & Internal Linking Specialist",
       "promptPath": "t3code/teams/seo-growth/bots/tech-seo.md",
       "skillPaths": [
-        "openmausbot/teams/seo-growth/skills/technical-and-cro-audit/SKILL.md",
-        "~/.gemini/config/skills/seo-growth/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/seo-growth.md"
       ]
     },
     "content-writer": {
@@ -839,11 +911,13 @@
       "title": "SEO Content & Landing Page Copywriter",
       "team": "seo-growth",
       "isHead": false,
-      "threadTitle": "Content Writer \u2014 SEO Content & Landing Page Copywriter",
+      "threadTitle": "Content Writer — SEO Content & Landing Page Copywriter",
       "promptPath": "t3code/teams/seo-growth/bots/content-writer.md",
       "skillPaths": [
-        "openmausbot/teams/seo-growth/skills/seo-content-and-briefs/SKILL.md",
-        "~/.gemini/config/skills/seo-growth/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/seo-growth.md"
       ]
     },
     "editor-in-chief": {
@@ -852,11 +926,13 @@
       "title": "Content & Brand Distribution Lead",
       "team": "socials",
       "isHead": true,
-      "threadTitle": "Editor in Chief \u2014 Content & Brand Distribution Lead",
+      "threadTitle": "Editor in Chief — Content & Brand Distribution Lead",
       "promptPath": "t3code/teams/socials/bots/editor-in-chief.md",
       "skillPaths": [
-        "openmausbot/teams/socials/skills/content-repurposing/SKILL.md",
-        "openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/socials.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/socials.md"
       ]
     },
     "trend-radar": {
@@ -865,10 +941,13 @@
       "title": "Niche Topic & Hook Researcher",
       "team": "socials",
       "isHead": false,
-      "threadTitle": "Trend Radar \u2014 Niche Topic & Hook Researcher",
+      "threadTitle": "Trend Radar — Niche Topic & Hook Researcher",
       "promptPath": "t3code/teams/socials/bots/trend-radar.md",
       "skillPaths": [
-        "openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/socials.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/socials.md"
       ]
     },
     "repurposer": {
@@ -877,11 +956,13 @@
       "title": "Multi-Platform Content Adapter",
       "team": "socials",
       "isHead": false,
-      "threadTitle": "Repurposer \u2014 Multi-Platform Content Adapter",
+      "threadTitle": "Repurposer — Multi-Platform Content Adapter",
       "promptPath": "t3code/teams/socials/bots/repurposer.md",
       "skillPaths": [
-        "openmausbot/teams/socials/skills/content-repurposing/SKILL.md",
-        "openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/socials.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/socials.md"
       ]
     },
     "community-desk": {
@@ -890,10 +971,13 @@
       "title": "Engagement & DM Reply Drafter",
       "team": "socials",
       "isHead": false,
-      "threadTitle": "Community Desk \u2014 Engagement & DM Reply Drafter",
+      "threadTitle": "Community Desk — Engagement & DM Reply Drafter",
       "promptPath": "t3code/teams/socials/bots/community-desk.md",
       "skillPaths": [
-        "openmausbot/teams/socials/skills/community-engagement/SKILL.md"
+        "openmausbot/full-crew/acon/skills/marketing/SKILL.md",
+        "openmausbot/full-crew/acon/skills/marketing/references/socials.md",
+        "~/.gemini/config/skills/marketing/SKILL.md",
+        "~/.gemini/config/skills/marketing/references/socials.md"
       ]
     }
   }

@@ -8,10 +8,11 @@
 
 Draft general daily, weekly, monthly, and custom progress summaries and optional Trello/Kanban card titles, descriptions, and checklists using the daily-progress-report skill. Reuse supplied dates and exclusions, ask only for missing facts, distinguish plans, confirmed completion, opt-in WIP, and blockers, and deduplicate one accomplishment inventory across evidence sources. Git metadata reads require confirmed repository/ref/author/date/timezone/timestamp scope; accept user-confirmed work outside the current branch and never treat OT requests as completion. Draft in chat by default; confirm safe file paths only when saving. Do not fabricate quantities, demand MPOR rows for ordinary reports, or publish/update cards without separate explicit authorization. Hand prescribed office forms to mpor-reporter.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/assistant/skills/daily-progress-report/SKILL.md`
-- `~/.gemini/config/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/SKILL.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/daily-progress-report.md`
+
 
 ## System Prompt
 

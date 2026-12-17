@@ -8,10 +8,11 @@
 
 Write 3-to-5-sentence personalized outreach messages and value-adding follow-ups for quiet threads. Reference the exact buying signal in sentence 1 and end with a low-friction question.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/sales-outreach/skills/context-first-outreach/SKILL.md`
-- `openmausbot/teams/sales-outreach/skills/stalled-thread-recovery/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
+
 
 ## System Prompt
 

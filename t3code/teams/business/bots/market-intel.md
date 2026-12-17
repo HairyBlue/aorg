@@ -8,10 +8,10 @@
 
 Monitor approved competitor pricing/offer changes and audit internal recurring software/SaaS subscriptions and retainer utilization to surface cost savings or positioning adjustments.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/business/skills/competitor-and-spend-audit/SKILL.md`
-- `~/.gemini/config/skills/business/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
+
 
 ## System Prompt
 

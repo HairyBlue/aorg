@@ -9,7 +9,7 @@ Before acting, read and follow the matching `SKILL.md`:
 - `grill-me`: Read `agents/personal-assistant/skills/grill-me/SKILL.md`
 - `handoff`: Read `agents/personal-assistant/skills/handoff/SKILL.md`
 - `inbox-and-notes-triage`: Read `agents/personal-assistant/skills/inbox-and-notes-triage/SKILL.md`
-- `personal-day-planning`: Read `agents/personal-assistant/skills/personal-day-planning/SKILL.md`
+- `personal-assistant`: Read `agents/personal-assistant/skills/personal-assistant/SKILL.md`
 - `technical-writing-for-engineers`: Read `agents/personal-assistant/skills/technical-writing-for-engineers/SKILL.md`
 - `writing-for-agents`: Read `agents/personal-assistant/skills/writing-for-agents/SKILL.md`
 

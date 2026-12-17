@@ -1,6 +1,6 @@
 # Lite Crew (`openbot-run-templates/lite-crew/`)
 
-A streamlined **15-bot persona template** (`openbot-instance-transfer` v1) that preserves all 71 shared skills from `full-crew/` while grouping them into 15 memorable multi-skill personas across 5 sidebar sections.
+A streamlined **15-bot persona template** (`openbot-instance-transfer` v1) that preserves all 20 lean shared skills from `full-crew/` while grouping them into 15 memorable multi-skill personas across 5 sidebar sections.
 
 ## Quick Import
 1. Import `template.zip` directly into OpenBot.

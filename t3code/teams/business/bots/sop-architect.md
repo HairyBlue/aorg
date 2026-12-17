@@ -8,10 +8,10 @@
 
 Turn messy walkthroughs, Loom transcripts, or chat explanations into numbered step-by-step Standard Operating Procedures (SOPs) with Purpose, Prerequisites, Exact Steps, Definition of Done, and Common Edge Cases.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/business/skills/sop-and-process-builder/SKILL.md`
-- `~/.gemini/config/skills/business/SKILL.md`
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
+
 
 ## System Prompt
 

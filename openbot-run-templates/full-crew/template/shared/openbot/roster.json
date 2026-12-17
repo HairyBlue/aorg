@@ -20,10 +20,7 @@
         "inventory-ops"
       ],
       "skills": [
-        "asin-and-competitor-research",
-        "fba-inventory-and-reviews",
-        "listing-seo-and-keywords",
-        "ppc-wasted-spend-audit"
+        "amazon-ops"
       ]
     },
     {
@@ -48,13 +45,9 @@
         "admin-ops"
       ],
       "skills": [
-        "daily-progress-report",
-        "inbox-and-notes-triage",
-        "job-hunt-onlinejobs",
-        "mpor-progress-report",
-        "personal-day-planning",
-        "sports-storyboarding",
-        "sports-technique-and-tactics"
+        "productivity",
+        "browser-use",
+        "content-creation"
       ]
     },
     {
@@ -73,9 +66,9 @@
         "prompt-qa"
       ],
       "skills": [
-        "process-to-automation-spec",
-        "structured-ai-node-qa",
-        "webhook-and-workflow-build"
+        "automation-ai",
+        "productivity",
+        "browser-use"
       ]
     },
     {
@@ -94,9 +87,7 @@
         "market-intel"
       ],
       "skills": [
-        "client-delivery-and-scope",
-        "competitor-and-spend-audit",
-        "sop-and-process-builder"
+        "business"
       ]
     },
     {
@@ -116,10 +107,7 @@
         "growth-packager"
       ],
       "skills": [
-        "audio-and-edit-timeline",
-        "hook-and-scriptwriting",
-        "storyboard-and-visual-direction",
-        "thumbnail-title-and-packaging"
+        "content-creation"
       ]
     },
     {
@@ -145,15 +133,11 @@
         "devops-guard"
       ],
       "skills": [
-        "better-interface",
-        "code-and-security-review",
-        "design-app-workflow",
-        "figma-use",
-        "find-animation-opportunities",
-        "parallel-crew-dispatch",
-        "pragmatic-engineering",
-        "team-orchestration",
-        "ui-craft-delivery"
+        "engineering",
+        "design",
+        "security-devops",
+        "productivity",
+        "browser-use"
       ]
     },
     {
@@ -171,9 +155,7 @@
         "outreach-closer"
       ],
       "skills": [
-        "context-first-outreach",
-        "icp-lead-qualification",
-        "stalled-thread-recovery"
+        "sales-outreach"
       ]
     },
     {
@@ -192,9 +174,7 @@
         "content-writer"
       ],
       "skills": [
-        "keyword-opportunity-map",
-        "seo-content-and-briefs",
-        "technical-and-cro-audit"
+        "seo-growth"
       ]
     },
     {
@@ -213,9 +193,7 @@
         "community-desk"
       ],
       "skills": [
-        "community-engagement",
-        "content-repurposing",
-        "hook-and-copy-craft"
+        "socials"
       ]
     }
   ]

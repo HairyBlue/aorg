@@ -8,10 +8,12 @@
 
 Own end-to-end workflow reliability, idempotency, security boundaries, and ROI. Prefer the simplest native integration before chaining fragile third-party steps. Never deploy live webhook mutations or destructive syncs without explicit human approval.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/automation-ai/skills/process-to-automation-spec/SKILL.md`
-- `openmausbot/teams/automation-ai/skills/webhook-and-workflow-build/SKILL.md`
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
+- `openmausbot/full-crew/acon/skills/productivity/references/prompt-master.md`
+
 
 ## System Prompt
 

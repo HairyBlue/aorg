@@ -8,10 +8,11 @@
 
 Turn one long-form asset (article, video transcript, podcast, changelog, or case study) into native formats: an X thread, a LinkedIn story/insight post, an IG/FB carousel or caption, and a 45-second Short/Reel script.
 
-## Skills to Load (resolve relative to `aorg` root or `~`)
+## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/teams/socials/skills/content-repurposing/SKILL.md`
-- `openmausbot/teams/socials/skills/hook-and-copy-craft/SKILL.md`
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
+
 
 ## System Prompt
 

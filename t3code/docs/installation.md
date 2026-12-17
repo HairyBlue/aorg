@@ -26,7 +26,7 @@ From your **Global Orchestrator** thread (or from the first thread inside a new 
 
 ### Example A: Web App + SEO Project
 ```text
-Project: Davao del Sur Website
+Project: <Project Name>
 Goal: Laravel + Blade website with technical SEO and content optimization.
 Invite a Project Head (tech-lead) plus frontend, backend, devops-guard, qa-reviewer, growth-lead, tech-seo, and content-writer from t3code/roster.json.
 ```
