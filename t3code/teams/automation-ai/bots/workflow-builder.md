@@ -10,7 +10,7 @@ Design and debug n8n workflows, Make scenarios, Zapier zaps, Google Apps Scripts
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
 - `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
 - `openmausbot/full-crew/acon/skills/engineering/references/browser-use.md`
 

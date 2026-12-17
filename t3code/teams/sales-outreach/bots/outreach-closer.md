@@ -10,7 +10,7 @@ Write 3-to-5-sentence personalized outreach messages and value-adding follow-ups
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
 
 

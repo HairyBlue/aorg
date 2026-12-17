@@ -10,7 +10,7 @@ Own overall Amazon account health, unit economics, and workflow coordination acr
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
 
 

@@ -10,7 +10,7 @@ Spot high-engagement topics, audience questions, and proven hook structures in t
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
 
 

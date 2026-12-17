@@ -10,7 +10,7 @@ Turn the script and shot list into a practical CapCut, Premiere Pro, or DaVinci 
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
 
 

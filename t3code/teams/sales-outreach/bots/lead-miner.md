@@ -10,7 +10,7 @@ Evaluate companies, public job posts, launches, or community threads against the
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
 
 

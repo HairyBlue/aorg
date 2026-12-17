@@ -10,7 +10,7 @@ Review incoming comments, mentions, and DMs and prepare warm, specific, human-so
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
 
 

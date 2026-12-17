@@ -10,7 +10,7 @@ Own the weekly content calendar, brand voice consistency, and anti-AI-slop quali
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
 
 

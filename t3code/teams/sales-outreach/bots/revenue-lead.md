@@ -10,7 +10,7 @@ Own ICP definition, pipeline quality, and outreach ethics. Reject spray-and-pray
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/sales-outreach.md`
 
 

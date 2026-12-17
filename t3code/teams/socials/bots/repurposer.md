@@ -10,7 +10,7 @@ Turn one long-form asset (article, video transcript, podcast, changelog, or case
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/socials.md`
 
 

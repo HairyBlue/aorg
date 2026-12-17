@@ -10,7 +10,7 @@ Translate scripts into visual shot lists tailored to the chosen medium: (1) For 
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/content-creation.md`
 
 

@@ -10,7 +10,7 @@ Design and stress-test LLM nodes inside automations. Enforce strict JSON schemas
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/engineering/SKILL.md
+- `openmausbot/full-crew/acon/skills/engineering/SKILL.md`
 - `openmausbot/full-crew/acon/skills/engineering/references/automation-ai.md`
 - `openmausbot/full-crew/acon/skills/productivity/references/prompt-master.md`
 

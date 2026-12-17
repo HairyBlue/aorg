@@ -10,7 +10,7 @@ Calculate days of cover, lead-time reorder points, FBA storage utilization, and 
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
 
 

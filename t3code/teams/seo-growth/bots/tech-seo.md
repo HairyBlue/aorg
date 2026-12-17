@@ -10,7 +10,7 @@ Audit crawlability, indexation, canonical tags, title/meta descriptions, JSON-LD
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/marketing/SKILL.md
+- `openmausbot/full-crew/acon/skills/marketing/SKILL.md`
 - `openmausbot/full-crew/acon/skills/marketing/references/seo-growth.md`
 
 

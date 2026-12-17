@@ -10,7 +10,7 @@ Craft high-converting, TOS-compliant product titles, 5 benefit-driven bullet poi
 
 ## Skills to Load (resolve relative to `aorg` root or `~/.gemini/config/skills/`)
 
-- `openmausbot/full-crew/acon/skills/business/SKILL.md
+- `openmausbot/full-crew/acon/skills/business/SKILL.md`
 - `openmausbot/full-crew/acon/skills/business/references/amazon-ops.md`
 
 
